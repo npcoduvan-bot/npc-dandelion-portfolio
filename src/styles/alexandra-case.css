@@ -1,0 +1,29 @@
+.alexandra-case{--alex-accent:#d6ad97;--alex-muted:#b9aeaa}
+.alex-toolbar,.alex-bottom-nav{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;border-top:1px solid var(--line);font-size:.875rem}
+.alex-toolbar span{color:var(--alex-muted)}.alex-toolbar a:hover,.alex-bottom-nav a:hover{color:var(--alex-accent)}
+.alex-intro{padding:72px 0 48px}.alex-eyebrow{font-size:.875rem;line-height:1.6;letter-spacing:.13em;text-transform:uppercase;color:var(--alex-muted);margin:0 0 24px}
+.alex-intro h1{font:400 clamp(3rem,7.6vw,7.6rem)/1.05 'Cormorant Garamond',Georgia,serif;letter-spacing:-.025em;margin:0}
+.alex-intro h1 span{color:var(--alex-accent);padding-left:12%}
+.alex-intro-bottom{display:flex;justify-content:space-between;gap:24px;margin-top:38px}
+.alex-intro-bottom p{font-size:1rem;line-height:1.7;margin:0}.alex-intro-bottom p:last-child{color:var(--alex-muted)}
+.alex-screen{margin:0;min-width:0}.alex-screen img{width:100%;height:auto}.alex-screen a{display:block}
+.alex-screen figcaption,.alex-detail-note{font-size:.875rem;line-height:1.6;color:var(--alex-muted);margin:16px 0 0}
+.alex-section{padding:100px 0;border-bottom:1px solid var(--line)}
+.alex-overview{display:grid;grid-template-columns:1fr 1fr;gap:9%}
+.alexandra-case h2{font:400 clamp(2.4rem,4.3vw,4.5rem)/1.08 'Cormorant Garamond',Georgia,serif;letter-spacing:-.02em;margin:0 0 28px}
+.alexandra-case h2 em{font-style:normal;color:var(--alex-accent)}
+.alex-copy p,.alex-section-heading>p:last-child,.alex-finish>p:not(.alex-eyebrow){font-size:1rem;line-height:1.85;color:#d2c9c5;margin:0 0 20px}
+.alex-facts{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px;margin:38px 0 0;padding-top:28px;border-top:1px solid var(--line)}
+.alex-facts dt{font-size:.875rem;color:var(--alex-muted);margin-bottom:9px}.alex-facts dd{font-size:1rem;line-height:1.6;margin:0}
+.alex-section-heading{display:grid;grid-template-columns:1fr 1fr;column-gap:9%;margin-bottom:40px}
+.alex-section-heading .alex-eyebrow{grid-column:1/-1}.alex-section-heading h2{margin:0}.alex-section-heading>p:last-child{align-self:end;margin:0}
+.alex-visual-detail{aspect-ratio:2.2;background:#e9dfcc url('/assets/alexandra/desktop.jpg') no-repeat right 52%;background-size:150% auto}
+.alex-booking{display:grid;grid-template-columns:.72fr 1.28fr;align-items:center;gap:6%}.alex-copy .alex-eyebrow{font-size:.875rem;color:var(--alex-muted)}
+.alex-copy .alex-aside{padding-left:20px;border-left:1px solid var(--alex-accent);color:var(--alex-muted);font-size:.9375rem;margin-top:28px}
+.alex-finish{padding:100px 0 80px;text-align:center}.alex-finish h2 span{color:var(--alex-accent)}.alex-finish>p:not(.alex-eyebrow){max-width:680px;margin:0 auto 30px}
+.alex-contact{display:inline-flex;min-height:48px;align-items:center;justify-content:center;border:1px solid var(--alex-accent);padding:14px 28px;border-radius:100px;font-size:1rem;transition:background .2s,color .2s}.alex-contact:hover{background:var(--alex-accent);color:#191412}
+@media(min-width:1500px){.alex-opening{max-width:1240px;margin-inline:auto}}
+@media(max-width:850px){.alex-intro{padding-top:48px}.alex-overview,.alex-booking{grid-template-columns:1fr;gap:36px}.alex-section{padding:64px 0}.alex-section-heading{grid-template-columns:1fr;gap:18px}.alex-section-heading .alex-eyebrow{margin-bottom:0}.alex-section-heading h2{margin-bottom:8px}.alex-finish{padding:64px 0}.alex-booking .alex-screen{max-width:100%}}
+@media(max-width:560px){.alex-intro{padding:36px 0 30px}.alex-intro h1{font-size:clamp(2.8rem,11.5vw,4rem)}.alex-intro h1 span{padding-left:5%}.alex-intro-bottom{display:block;margin-top:26px}.alex-intro-bottom p:last-child{margin-top:16px}.alex-toolbar{font-size:.875rem;align-items:start}.alex-toolbar span{text-align:right}.alex-facts{grid-template-columns:1fr;gap:22px}.alex-visual-detail{aspect-ratio:1.1;background-size:240% auto;background-position:95% 55%}.alex-bottom-nav{align-items:start;flex-direction:column}.alexandra-case .site-footer{gap:18px}.alex-section{padding:48px 0}.alex-eyebrow{letter-spacing:.08em}}
+@media(prefers-reduced-motion:reduce){.alexandra-case{scroll-behavior:auto}.alex-contact{transition:none}}
+

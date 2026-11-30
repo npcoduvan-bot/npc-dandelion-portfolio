@@ -91,6 +91,9 @@
 }
 
 /* Dima: use the exact approved image as the only cover artwork. No duplicate headlines, gradients or cat overlays. */
+.project-card.alexandra .cover-alexandra { background: #e8decc; }
+.project-card.alexandra .cover-photo { object-fit: contain; }
+.project-card.alexandra:focus-within .cover-photo { filter: grayscale(0); }
 .project-card.dima .cover-dima { background: #171615; }
 .project-card.dima .cover-dima::before,
 .project-card.dima .cover-dima::after { content: none; display: none; }
