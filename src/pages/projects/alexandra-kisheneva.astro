@@ -3,6 +3,10 @@ import '../../styles/global.css';
 import '../../styles/alexandra-case.css';
 import SiteHeader from '../../components/SiteHeader.astro';
 const canonical = 'https://npc-dandelion-portfolio.pages.dev/projects/alexandra-kisheneva/';
+// Desktop captures: published prototype v63. Mobile flow verified 2026-12-07.
+// Client URL returned HTTP 200 on five Russian check nodes on 2026-12-07.
+const live = 'https://resnitsylg.ru/';
+const assets = '/assets/alexandra/';
 ---
 <!doctype html>
 <html lang="ru">
@@ -10,58 +14,128 @@ const canonical = 'https://npc-dandelion-portfolio.pages.dev/projects/alexandra-
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#0a0a0b" />
-  <title>Александра Кишенева — сайт мастера ресниц · NPC Dandelion</title>
-  <meta name="description" content="Сайт мастера по наращиванию ресниц в Луганске: визуальная концепция, выбор места приёма, прайс и запись через мессенджеры. Веб-кейс NPC Dandelion." />
+  <link rel="preload" href="/fonts/portfolio/Cormorant-Garamond-Regular.ttf" as="font" type="font/ttf" crossorigin />
+  <title>Alex Lash Studio — сайт Александры Кишеневой · NPC Dandelion</title>
+  <meta name="description" content="Сайт мастера по наращиванию ресниц в Луганске: выбор эффекта, портфолио, прайс для двух мест приёма, окно записи и памятка клиентке. Кейс NPC Dandelion." />
   <link rel="canonical" href={canonical} />
   <meta property="og:type" content="article" />
   <meta property="og:url" content={canonical} />
-  <meta property="og:title" content="Александра Кишенева — сайт мастера ресниц" />
-  <meta property="og:description" content="Тёплая визуальная подача и понятный путь от знакомства с мастером до записи." />
-  <meta property="og:image" content="https://npc-dandelion-portfolio.pages.dev/assets/alexandra/desktop.jpg" />
+  <meta property="og:title" content="Alex Lash Studio — сайт Александры Кишеневой" />
+  <meta property="og:description" content="От выбора эффекта до записи: сайт мастера по наращиванию ресниц в Луганске." />
+  <meta property="og:image" content="https://npc-dandelion-portfolio.pages.dev/assets/alexandra/desktop-v63.jpg" />
 </head>
 <body class="alexandra-case">
 <a class="skip-link" href="#main">К содержимому</a>
 <div class="site-shell">
   <SiteHeader />
   <main id="main">
-    <nav class="alex-toolbar" aria-label="Навигация по кейсу"><a href="/#projects">Все проекты</a><span>Веб-дизайн / 2026</span></nav>
+    <nav class="alex-toolbar" aria-label="Навигация по кейсу">
+      <a href="/#projects">← Все проекты</a>
+      <a href={live} target="_blank" rel="noopener noreferrer">Смотреть сайт</a>
+    </nav>
     <header class="alex-intro">
-      <p class="alex-eyebrow">Сайт мастера · Луганск</p>
+      <p class="alex-eyebrow">Alex Lash Studio · Веб-дизайн / 2026</p>
       <h1>Александра<br /><span>Кишенева</span></h1>
-      <div class="alex-intro-bottom"><p>Знакомство, которое<br />начинается со взгляда.</p><p>Визуальная концепция, интерфейс<br />и реализация сайта.</p></div>
+      <div class="alex-intro-bottom">
+        <p>Сайт мастера по наращиванию<br />ресниц в Луганске.</p>
+        <p>Визуальная концепция, интерфейс<br />и реализация сайта.</p>
+      </div>
     </header>
     <figure class="alex-screen alex-opening">
-      <a href="/assets/alexandra/desktop.jpg" target="_blank" rel="noopener" aria-label="Открыть скриншот главной страницы в полном размере"><img src="/assets/alexandra/desktop.jpg" width="1137" height="712" alt="Главный экран Alex Lash Studio: крупный план глаза, ботанические детали, имя Александры и кнопка записи" fetchpriority="high" /></a>
-      <figcaption>Главный экран · знакомство с мастером и переход к записи</figcaption>
+      <a href={`${assets}desktop-v63.jpg`} target="_blank" rel="noopener" aria-label="Открыть скриншот главной страницы в полном размере">
+        <img src={`${assets}desktop-v63.jpg`} width="1333" height="714" alt="Главная Alex Lash Studio на десктопе: наращивание ресниц, имя Александры, фотография глаза и выбор места приёма" fetchpriority="high" />
+      </a>
+      <figcaption>Главная · десктоп. Скриншоты можно открыть в полном размере.</figcaption>
     </figure>
 
     <section class="alex-section alex-overview" aria-labelledby="task-title">
-      <div><p class="alex-eyebrow">Задача</p><h2 id="task-title">Красота —<br />в деталях.<br /><em>Ясность — тоже.</em></h2></div>
-      <div class="alex-copy"><p>У Александры два места приёма — дома и в студии. Сайт должен знакомить с мастером и её работами, помогать разобраться в услугах и вести к записи с понятными условиями.</p><p>Я связала визуальную подачу с этой задачей: крупные фотографии показывают характер работы, спокойный фон оставляет место для информации, а выбор места приёма появляется уже на первом экране.</p>
-      <dl class="alex-facts"><div><dt>Проект</dt><dd>Персональный сайт мастера ресниц</dd></div><div><dt>Моя работа</dt><dd>Концепция, веб-дизайн, реализация</dd></div><div><dt>Структура</dt><dd>Главная и памятка клиентке</dd></div><div><dt>Запись</dt><dd>Telegram, ВКонтакте и телефон</dd></div></dl></div>
+      <div><p class="alex-eyebrow">Задача</p><h2 id="task-title">От первого взгляда<br /><em>до записи.</em></h2></div>
+      <div class="alex-copy">
+        <p>Помочь клиентке выбрать эффект, посмотреть цены и примеры работ, а затем записаться к Александре. Учесть два места приёма — на дому и в студии — и сделать этот путь удобным с телефона.</p>
+        <p>Тёплая светлая палитра, оливковые оттенки и ботанические детали поддерживают фотографии. Крупные планы ресниц помогают рассмотреть результат, а спокойная типографика оставляет место для условий и подсказок.</p>
+        <dl class="alex-facts">
+          <div><dt>Проект</dt><dd>Персональный сайт мастера ресниц</dd></div>
+          <div><dt>Моя работа</dt><dd>Концепция, веб-дизайн, реализация</dd></div>
+          <div><dt>Структура</dt><dd>Главная и «Памятка клиентке»</dd></div>
+          <div><dt>Запись</dt><dd>Telegram, ВКонтакте и телефон</dd></div>
+        </dl>
+      </div>
     </section>
 
-    <section class="alex-section" aria-labelledby="visual-title">
-      <div class="alex-section-heading"><p class="alex-eyebrow">Визуальное решение</p><h2 id="visual-title">Мягкий свет.<br />Выразительный взгляд.</h2><p>Тёплая светлая основа, терракотовые акценты и ботанические детали. Крупный план глаза становится центром композиции, а овальные формы поддерживают плавные линии фотографии.</p></div>
-      <div class="alex-visual-detail" role="img" aria-label="Деталь главного экрана: фотография глаза в овальной форме и растительные тени"></div>
-      <p class="alex-detail-note">Фрагмент главного экрана · цвет, фотография и пластика форм</p>
+    <section class="alex-section" aria-labelledby="effects-title">
+      <div class="alex-section-heading">
+        <p class="alex-eyebrow">Найди свой эффект</p>
+        <h2 id="effects-title">Выбрать<br /><em>глазами.</em></h2>
+        <p>Классика, мягкий объём 2D–3D и выразительные 4D–5D / Hollywood показаны через фотографии и короткие пояснения. Так клиентка может сравнить характер результата, даже если ещё не разбирается в названиях.</p>
+      </div>
     </section>
 
-    <section class="alex-section" aria-labelledby="services-title">
-      <div class="alex-section-heading"><p class="alex-eyebrow">Выбор услуги</p><h2 id="services-title">Два места приёма.<br />Один понятный выбор.</h2><p>Переключатель «На дому / В студии» объединяет место приёма и соответствующие условия. Прайс организован строками: услуга, стоимость и переход к записи находятся рядом.</p></div>
-      <figure class="alex-screen"><a href="/assets/alexandra/services.jpg" target="_blank" rel="noopener" aria-label="Открыть скриншот прайса в полном размере"><img src="/assets/alexandra/services.jpg" width="1137" height="712" loading="lazy" decoding="async" alt="Раздел прайса с переключателем На дому / В студии, адресом и списком услуг" /></a><figcaption>Прайс · место приёма, услуги и стоимость в одном разделе</figcaption></figure>
+    <section class="alex-section" aria-labelledby="portfolio-title">
+      <div class="alex-section-heading">
+        <p class="alex-eyebrow">Портфолио</p>
+        <h2 id="portfolio-title">Увидеть<br />результат.</h2>
+        <p>В галерее собраны работы Александры. Фильтры помогают посмотреть конкретный эффект, фотографии открываются крупнее, а блок «До / После» позволяет сравнить результат на одном примере.</p>
+      </div>
+      <figure class="alex-screen">
+        <a href={`${assets}portfolio-v63.jpg`} target="_blank" rel="noopener" aria-label="Открыть скриншот портфолио в полном размере">
+          <img src={`${assets}portfolio-v63.jpg`} width="1348" height="926" loading="lazy" decoding="async" alt="Портфолио Александры: выбран фильтр 2D, показаны фотографии работ с подписями" />
+        </a>
+        <figcaption>Портфолио · работы с выбранным фильтром «2D»</figcaption>
+      </figure>
     </section>
 
-    <section class="alex-section alex-booking" aria-labelledby="booking-title">
-      <div class="alex-copy"><p class="alex-eyebrow">Путь к записи</p><h2 id="booking-title">Остаётся<br />написать.</h2><p>После выбора услуги открывается окно записи. В нём уже подготовлено сообщение с местом приёма, услугой и стоимостью — клиентке остаётся скопировать его и связаться с Александрой.</p><p>Telegram, ВКонтакте и телефон собраны рядом. Дату и время клиентка согласовывает непосредственно с мастером.</p><p class="alex-aside">Так интерфейс помогает начать разговор и передать нужные детали без повторного поиска по странице.</p></div>
-      <figure class="alex-screen"><a href="/assets/alexandra/booking.jpg" target="_blank" rel="noopener" aria-label="Открыть скриншот окна записи в полном размере"><img src="/assets/alexandra/booking.jpg" width="1150" height="720" loading="lazy" decoding="async" alt="Окно записи с готовым сообщением, выбранной услугой и кнопками ВКонтакте и Telegram" /></a><figcaption>Окно записи · готовое сообщение и выбор способа связи</figcaption></figure>
+    <section class="alex-section" aria-labelledby="booking-title">
+      <div class="alex-section-heading">
+        <p class="alex-eyebrow">Мобильный сценарий</p>
+        <h2 id="booking-title">От цены<br /><em>к записи.</em></h2>
+        <div class="alex-copy">
+          <p>Переключатель «На дому / В студии» меняет адрес и прайс. В строке каждой услуги есть кнопка записи: клиентка видит стоимость и сразу выбирает нужное наращивание.</p>
+          <p>Нажатие на «Объём 2D» открывает окно с готовым сообщением: место приёма, услуга и цена уже подставлены. Текст можно скопировать и отправить через Telegram или ВКонтакте. Дату и время клиентка согласовывает с мастером.</p>
+        </div>
+      </div>
+      <div class="alex-mobile-flow" aria-label="Выбор услуги и окно записи">
+        <figure class="alex-screen alex-phone">
+          <a href={`${assets}mobile-services-20261207.jpg`} target="_blank" rel="noopener" aria-label="Открыть мобильный скриншот выбора услуги в полном размере">
+            <img src={`${assets}mobile-services-20261207.jpg`} width="390" height="844" loading="lazy" decoding="async" alt="Выбор услуги на телефоне: приём на дому, прайс и кнопка записи на объём 2D за 2200 рублей" />
+          </a>
+          <figcaption>Выбор услуги · объём 2D на дому</figcaption>
+        </figure>
+        <figure class="alex-screen alex-phone">
+          <a href={`${assets}mobile-booking-20261207.jpg`} target="_blank" rel="noopener" aria-label="Открыть мобильный скриншот окна записи в полном размере">
+            <img src={`${assets}mobile-booking-20261207.jpg`} width="390" height="844" loading="lazy" decoding="async" alt="Окно записи после выбора 2D: сообщение с услугой, местом и ценой, кнопки копирования, Telegram и ВКонтакте" />
+          </a>
+          <figcaption>Окно записи · выбор сохранён в сообщении</figcaption>
+        </figure>
+      </div>
+      <p class="alex-detail-note">Кадры опубликованного прототипа · декабрь 2026</p>
     </section>
 
-    <section class="alex-finish" aria-labelledby="result-title"><p class="alex-eyebrow">Результат</p><h2 id="result-title">Характер мастера.<br /><span>Продуманный интерфейс.</span></h2><p>Сайт объединяет знакомство с Александрой, выбор услуги и переход к личной записи. Визуальная часть создаёт настроение, а структура помогает найти нужную информацию.</p><a class="alex-contact" href="https://t.me/npc_dandelion" target="_blank" rel="noopener noreferrer">Обсудить свой сайт</a></section>
+    <section class="alex-section" aria-labelledby="care-title">
+      <div class="alex-section-heading">
+        <p class="alex-eyebrow">Памятка клиентке</p>
+        <h2 id="care-title">До встречи.<br />И после неё.</h2>
+        <p>Подготовка к визиту, уход после наращивания и ответы на вопросы вынесены на отдельную страницу. К памятке можно вернуться из меню, с главной или из нижней панели на телефоне.</p>
+      </div>
+      <figure class="alex-screen">
+        <a href={`${assets}care-v63.jpg`} target="_blank" rel="noopener" aria-label="Открыть скриншот памятки клиентке в полном размере">
+          <img src={`${assets}care-v63.jpg`} width="1348" height="926" loading="lazy" decoding="async" alt="Отдельная страница Памятка клиентке с заголовком Красивые ресницы начинаются с заботы и навигацией по подготовке и уходу" />
+        </a>
+        <figcaption>Памятка клиентке · отдельная страница с навигацией по разделам</figcaption>
+      </figure>
+    </section>
+
+    <section class="alex-finish" aria-labelledby="result-title">
+      <p class="alex-eyebrow">Результат</p>
+      <h2 id="result-title">Выбрать. Рассмотреть.<br /><span>Записаться.</span></h2>
+      <p>Сайт объединяет выбор эффекта, реальные работы и цены для двух мест приёма. Окно записи помогает перейти к разговору с мастером, а памятка остаётся под рукой после визита.</p>
+      <div class="alex-actions">
+        <a class="alex-contact" href={live} target="_blank" rel="noopener noreferrer">Смотреть сайт</a>
+        <a class="alex-secondary-link" href="https://t.me/npc_dandelion" target="_blank" rel="noopener noreferrer">Обсудить свой сайт ↗</a>
+      </div>
+    </section>
     <nav class="alex-bottom-nav" aria-label="Другие проекты"><a href="/#projects">Все проекты</a><a href="/projects/dima-ne-na-zakaz/">Следующий кейс: Дима — не на заказ</a></nav>
   </main>
   <footer class="site-footer"><span>© 2026 NPC Dandelion</span><a href="#top">Наверх</a><span>Графический и веб-дизайн</span></footer>
 </div>
 </body>
 </html>
-
