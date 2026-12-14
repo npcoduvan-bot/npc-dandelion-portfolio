@@ -40,6 +40,23 @@
   .home-hero + :global(.projects) { position: relative; z-index: 1; }
   .hero-leaves { position: absolute; left: 12%; top: -80px; width: 94%; aspect-ratio: 4 / 3; z-index: 0; pointer-events: none; }
   .hero-leaves img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; filter: url(#hero-plum-grade); }
+  @media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .hero-leaves.is-swaying {
+      /* The stems meet near (630, 1054) in the single 1536 × 1152 artwork. */
+      transform-origin: 41% 91.5%;
+      --leaf-sway: rotate(-.9deg);
+      animation: leaf-sway 2.8s ease-in-out infinite;
+    }
+
+    /* Keep the upper tip at the same height near the contact button. */
+    @media (max-width: 1150px) {
+      .hero-leaves.is-swaying { --leaf-sway: skewX(.75deg); }
+    }
+  }
+  @keyframes leaf-sway {
+    0%, 100% { transform: none; }
+    38% { transform: var(--leaf-sway); }
+  }
   .hero-content { position: relative; z-index: 1; padding-top: 6.44097cqw; margin-left: 5.34722%; width: 49.51389%; }
   h1 { font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; font-synthesis: none; font-optical-sizing: none; font-size: 8.0078125cqw; line-height: 7.6171875cqw; color: #efedeb; margin: 0; }
   h1 > span { display: block; height: 7.77778cqw; white-space: nowrap; position: relative; }
@@ -118,5 +135,33 @@
     window.addEventListener('pageshow', measure);
     new ResizeObserver(measure).observe(stage);
     measure();
+
+    const artwork = stage.querySelector<HTMLElement>('.hero-art');
+    const leaves = stage.querySelector<HTMLElement>('.hero-leaves');
+    if (artwork && leaves) {
+      const motion = matchMedia('(any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference)');
+      let lastMove = 0;
+      const rest = () => leaves.classList.remove('is-swaying');
+      const sway = (event: PointerEvent) => {
+        if (event.pointerType !== 'mouse') return;
+        const { top, bottom } = artwork.getBoundingClientRect();
+        if (event.clientY < top || event.clientY > bottom) return;
+        lastMove = performance.now();
+        leaves.classList.add('is-swaying');
+      };
+      // Finish the current cycle at the original pose, even on a quick exit.
+      leaves.addEventListener('animationiteration', () => {
+        if (performance.now() - lastMove > 650) rest();
+      });
+      const syncMotion = () => {
+        if (motion.matches) document.addEventListener('pointermove', sway, { passive: true });
+        else {
+          document.removeEventListener('pointermove', sway);
+          rest();
+        }
+      };
+      motion.addEventListener('change', syncMotion);
+      syncMotion();
+    }
   }
 </script>
