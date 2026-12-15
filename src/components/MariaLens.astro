@@ -27,7 +27,7 @@
 <style>
   .maria-motion{min-width:0}
   .maria-motion-stage{position:relative;display:grid;place-items:center;aspect-ratio:1;min-height:340px;background:#10271e;border:1px solid #788c724d;overflow:hidden}
-  .maria-motion-index,.maria-motion-detail{position:absolute;left:7%;font:400 9px/1.5 Montserrat,Arial,sans-serif;letter-spacing:.16em;color:#acbba1}
+  .maria-motion-index,.maria-motion-detail{position:absolute;left:7%;font:400 var(--meta)/1.5 Montserrat,Arial,sans-serif;letter-spacing:.16em;color:#acbba1}
   .maria-motion-index{top:7%}.maria-motion-detail{bottom:7%}
   .maria-live-lens{position:relative;display:block;width:72%;aspect-ratio:1;padding:0;border:0;border-radius:50%;background:transparent;color:#efe6d3;cursor:pointer;touch-action:pan-y}
   .maria-live-lens:focus-visible{outline:2px solid #e2dac4;outline-offset:12px}
@@ -40,9 +40,9 @@
   .maria-iris{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
   .maria-iris :global(path){fill:#091c16;stroke:#889d8655;stroke-width:.45;stroke-linejoin:round}
   .maria-iris-label{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;background:#091c16;font:400 clamp(24px,3.3vw,46px)/1.08 'Cormorant Garamond',Georgia,serif;letter-spacing:0;pointer-events:none}
-  .maria-iris-label small{font:400 6px/1.5 Montserrat,Arial,sans-serif;letter-spacing:.16em;color:#b8c2a8}
+  .maria-iris-label small{font:400 var(--meta)/1.25 Montserrat,Arial,sans-serif;letter-spacing:.07em;max-width:70%;text-align:center;color:#b8c2a8}
   .maria-iris-label b{font:300 22px/1 Montserrat,Arial,sans-serif}
-  .maria-motion figcaption,.maria-motion noscript p{max-width:440px;margin-top:17px;font:300 11px/1.8 Montserrat,Arial,sans-serif;letter-spacing:.025em;color:#b6c3b4}
-  @media(max-width:700px){.maria-motion-stage{min-height:0;aspect-ratio:1}.maria-iris-label{font-size:clamp(25px,7vw,42px)}}
+  .maria-motion figcaption,.maria-motion noscript p{max-width:440px;margin-top:var(--caption-gap);color:#b6c3b4}
+  @media(max-width:700px){.maria-motion-stage{min-height:0;aspect-ratio:1}.maria-iris-label{font-size:clamp(22px,6.6vw,42px);gap:7px}}
   @media(prefers-reduced-motion:reduce){.maria-live-lens *{transition:none!important}}
 </style>

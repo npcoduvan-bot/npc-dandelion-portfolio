@@ -1,107 +1,50 @@
 @import url('https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700;800;900&display=swap');
 .dima-case{--ink:#f0efe9;--muted:#aaa9a4;--line:#3b3a37;--aqua:#8ac3b7;background:#0a0c0b;color:var(--ink)}
-.dima-case .site-shell{width:min(calc(100% - 8.5vw),1296px)}
 .dima-case h1,.dima-case h2,.dima-case h3,.dima-case p{margin-top:0}
-.dima-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:30px 0 74px}
-.dima-toolbar a,.dima-hero-top,.dima-eyebrow,.dima-figure-note,.dima-section-index,.dima-facts dt,.dima-figure-note,.dima-photo-polaroid figcaption,.dima-gallery-nav,.dima-visual-statement small,.dima-end>p{font:400 11px/1.4 Montserrat,Arial,sans-serif;letter-spacing:.11em}
-.dima-toolbar a:hover,.dima-gallery-nav a:hover,.dima-mobile-grid a:hover{text-decoration:underline;text-underline-offset:5px}
+.dima-gallery-nav a:hover,.dima-mobile-grid a:hover{text-decoration:underline;text-underline-offset:5px}
 .dima-hero-top{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #777771;padding-top:15px;color:#bfbdb5}
-.dima-headline{display:flex;align-items:end;justify-content:space-between;gap:40px;padding:32px 0 46px}
-.dima-eyebrow{margin-bottom:28px;color:#9d9b94}
-.dima-headline h1{font:500 clamp(74px,10vw,150px)/.86 Geologica,Montserrat,Arial,sans-serif;letter-spacing:-.075em;margin:0}
-.dima-headline h1 span{display:inline-block;color:var(--aqua);font-size:.38em;vertical-align:top;transform:translate(.1em,.02em)}
-.dima-headline>p{font-size:15px;line-height:1.5;margin:0 0 6px;color:#bebbb4;flex-shrink:0}
-.dima-cover-composition{position:relative;display:grid;grid-template-columns:1.2fr .62fr;align-items:start;gap:22px;padding:36px;background:#eae9e2;color:#121513;overflow:hidden}
-.dima-cover-composition figure{margin:0;min-width:0}.dima-cover-composition img{width:100%;height:100%;object-fit:cover}
-.dima-cover-sea img{height:auto;aspect-ratio:1.32;object-position:center}
-.dima-cover-composition figcaption{font-size:11px;line-height:1.5;letter-spacing:.06em;margin-top:10px;color:#484943}
-.dima-square-capture{position:relative;aspect-ratio:1;overflow:hidden;background:#101817;border:8px solid #141816}
-.dima-square-capture img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}
-.dima-square-caption{position:absolute;right:10px;bottom:10px;padding:7px 10px;background:#151816;color:#e7e7df;font-size:9px;letter-spacing:.1em}
-.dima-cover-side-note{position:absolute;right:34px;bottom:65px;color:#49544e;text-align:right;font:400 10px/1.8 Montserrat,Arial,sans-serif;letter-spacing:.14em}
 .dima-figure-note{color:#9c9b94;display:flex;justify-content:space-between;gap:15px;margin:17px 0 0}
-.dima-section{border-top:1px solid var(--line);padding-top:24px;margin-top:110px}
-.dima-section-index{display:flex;gap:30px;align-items:baseline;margin-bottom:68px}
-.dima-section-index>span{color:var(--aqua)}.dima-section-index h2{font:400 13px/1.6 Montserrat,Arial,sans-serif;letter-spacing:.14em;margin:0}
-.dima-overview-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%}
-.dima-overview h3,.dima-real-site h3,.dima-visual-copy h3,.dima-photo-heading h3,.dima-mobile-grid h3{font:400 clamp(55px,6.2vw,84px)/1.03 'Cormorant Garamond',Georgia,serif;letter-spacing:-.025em;margin:0}
-.dima-overview-grid>div>p,.dima-section-description,.dima-visual-copy>p,.dima-photo-heading>p,.dima-mobile-grid>div>p{font-size:16px;line-height:1.85;color:#b9b8b2;max-width:610px}
-.dima-overview-grid>div>p{margin-bottom:20px}
+.dima-section{border-top:1px solid var(--line)}
+.dima-section-index>span{color:var(--aqua)}
+.dima-overview-grid{display:grid;grid-template-columns:1fr 1fr}
+.dima-overview h3,.dima-visual-copy h3,.dima-photo-heading h3,.dima-mobile-grid h3{margin:0}
+.dima-overview-grid>div>p,.dima-visual-copy>p,.dima-photo-heading>p,.dima-mobile-grid>div>p{color:#b9b8b2;max-width:610px}
+
 .dima-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 30px;margin:50px 0 0}
-.dima-facts dt{color:#8e8d86;margin-bottom:10px}.dima-facts dd{font-size:13px;line-height:1.6;margin:0}
-.dima-real-site h3{margin-bottom:22px}.dima-section-description{max-width:740px;margin-bottom:36px}
-.dima-browser{border:1px solid #77746d;background:#e6e6df;box-shadow:0 20px 60px #0008}
-.dima-browser-bar{height:44px;background:#e8e7e2;color:#353733;border-bottom:1px solid #c2c1bb;display:grid;grid-template-columns:65px minmax(0,1fr) 25px;gap:18px;align-items:center;padding:0 15px;font-size:11px}
-.dima-browser-bar>span:nth-child(2){overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center;color:#777971}
-.dima-traffic{color:#95978d;letter-spacing:4px;font-size:10px}.dima-browser-bar a{font-size:19px}
-.dima-browser-window{position:relative;aspect-ratio:1.45;background:#ebeae5;overflow:hidden}
-.dima-browser-window iframe,.dima-browser-window img{position:absolute;inset:0;width:100%;height:100%;border:0}
-.dima-browser-window img{object-fit:cover;object-position:center top}
-.dima-browser-action{position:absolute;z-index:3;bottom:15px;right:15px;background:#111e;color:white;font-size:10px;letter-spacing:.08em;padding:13px 18px;backdrop-filter:blur(8px)}
-.dima-browser-action:hover{background:#111}
+.dima-facts dt{color:#8e8d86;margin-bottom:10px}.dima-facts dd{margin:0}
 .dima-visual-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:6%;min-height:490px}
 .dima-visual-statement{background:#e6e2d8;color:#0c1110;padding:52px 43px 30px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
 .dima-visual-statement>span{font:500 clamp(70px,8.5vw,120px)/.92 Geologica,Montserrat,Arial,sans-serif;letter-spacing:-.085em}
 .dima-accent{color:#72a99c}.dima-visual-statement small{font-size:11px;color:#494b47}
 .dima-visual-copy{display:flex;flex-direction:column;justify-content:space-between;align-items:start;gap:25px;padding:5px 0}
-.dima-visual-copy h3{font-size:clamp(47px,5.2vw,70px)}
 .dima-visual-copy blockquote{font:400 clamp(36px,4vw,56px)/1.05 'Cormorant Garamond',Georgia,serif;padding:12px 0 12px 23px;margin:0;border-left:1px solid var(--aqua)}
 .dima-photo-heading{display:grid;grid-template-columns:1fr 1fr;gap:7%;margin-bottom:58px}
 .dima-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;background:#c7c1b6;padding:40px 45px 50px;align-items:start}
 .dima-photo-grid figure{min-width:0;margin:0;background:#f1ede5;padding:13px 13px 20px;box-shadow:0 12px 20px #0002;color:#333}
-.dima-photo-polaroid img{width:100%;aspect-ratio:3/3.6;object-fit:cover;background:#ddd}
-.dima-photo-polaroid figcaption{margin-top:18px;color:#46443f;font-size:10px}
+.dima-photo-polaroid img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:#ddd}
+.dima-photo-polaroid figcaption{color:#46443f}
 .rotate-left{transform:rotate(-3deg);margin-top:25px!important}.rotate-right{transform:rotate(3deg);margin-top:-8px!important}.rotate-light{transform:rotate(-1deg);margin-top:28px!important}
 .dima-gallery-nav{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:25px;color:#c4c1b8}
 .dima-gallery-nav a{color:#f0efe9}
 .dima-mobile-grid{display:grid;grid-template-columns:1fr 360px;gap:10%;align-items:center}
-.dima-mobile-grid h3{margin-bottom:35px}.dima-mobile-grid>div>p{margin-bottom:30px}
+.dima-mobile-grid>div>p:last-of-type{margin-bottom:var(--grid-gap)}
 .dima-mobile-grid a{font-size:12px;letter-spacing:.09em;display:inline-block;border-bottom:1px solid var(--aqua);padding-bottom:8px}
-.dima-device{position:relative;width:100%;height:690px;border:8px solid #404441;border-radius:48px;background:#f1efeb;overflow:hidden;box-shadow:0 22px 55px #0008}
-.dima-device iframe{width:100%;height:100%;border:0}.dima-device-island{position:absolute;z-index:1;top:8px;left:50%;transform:translateX(-50%);width:92px;height:22px;background:#242725;border-radius:20px;pointer-events:none}
-.dima-end{border-top:1px solid var(--line);margin-top:115px;padding:25px 0 95px}
+.dima-end{border-top:1px solid var(--line)}
 .dima-end>p{color:#a6a49d}
-.dima-end h2{font:500 clamp(72px,11vw,160px)/.96 Geologica,Montserrat,Arial,sans-serif;letter-spacing:-.07em;margin:75px 0}
 .dima-end h2 span{color:var(--aqua)}.dima-end>div{display:flex;align-items:center;justify-content:space-between;gap:25px}
 .dima-end a{font-size:11px;letter-spacing:.1em;border-bottom:1px solid #b0b4a9;padding:14px 0}.dima-end a:hover{color:var(--aqua)}
-@media(max-width:1050px){.dima-case .site-shell{width:min(calc(100% - 48px),680px)}.dima-toolbar{padding-bottom:40px}.dima-headline{display:block}.dima-headline>p{margin-top:32px}.dima-headline h1{font-size:clamp(70px,14vw,120px)}.dima-overview-grid,.dima-visual-grid,.dima-photo-heading,.dima-mobile-grid{grid-template-columns:1fr;gap:35px}.dima-section-index{margin-bottom:38px}.dima-visual-grid{min-height:auto}.dima-visual-statement{min-height:375px}.dima-visual-copy{gap:28px}.dima-photo-grid{gap:16px;padding:35px 25px}.dima-mobile-grid{gap:48px}.dima-device{max-width:360px;margin:auto}}
-@media(max-width:560px){.dima-case .site-shell{width:calc(100% - 30px)}.dima-toolbar{padding:10px 0 34px}.dima-toolbar a,.dima-hero-top{font-size:9px}.dima-hero-top{flex-wrap:wrap;gap:8px}.dima-headline{padding:25px 0 30px}.dima-eyebrow{font-size:9px;margin-bottom:24px}.dima-headline h1{font-size:clamp(62px,13.9vw,85px)}.dima-headline>p{font-size:12px}.dima-cover-composition{gap:9px;padding:13px}.dima-cover-composition figcaption{font-size:8px}.dima-cover-side-note{display:none}.dima-square-capture{border-width:4px}.dima-square-caption{font-size:7px;right:2px;bottom:2px}.dima-figure-note{font-size:9px}.dima-section{margin-top:67px;padding-top:17px}.dima-section-index{gap:18px;margin-bottom:38px}.dima-section-index h2{font-size:12px}.dima-overview h3,.dima-real-site h3,.dima-visual-copy h3,.dima-photo-heading h3,.dima-mobile-grid h3{font-size:clamp(52px,12vw,67px)}.dima-overview-grid>div>p,.dima-section-description,.dima-visual-copy>p,.dima-photo-heading>p,.dima-mobile-grid>div>p{font-size:13px;line-height:1.8}.dima-facts{margin-top:35px;gap:26px 18px}.dima-facts dt{font-size:9px}.dima-facts dd{font-size:11px}.dima-browser-bar{font-size:8px;gap:4px;height:34px;grid-template-columns:43px 1fr 15px}.dima-browser-window{aspect-ratio:1/1.15}.dima-browser-action{font-size:8px;bottom:7px;right:7px;padding:8px}.dima-visual-statement{min-height:290px;padding:30px 20px}.dima-visual-statement>span{font-size:clamp(52px,12vw,72px)}.dima-visual-copy blockquote{font-size:40px}.dima-photo-grid{grid-template-columns:1fr;gap:25px;padding:27px 45px}.dima-photo-grid figure{width:100%;margin:0!important;transform:none!important}.dima-photo-polaroid img{aspect-ratio:1.15}.dima-gallery-nav{font-size:9px;flex-wrap:wrap}.dima-device{height:620px;max-width:330px}.dima-end{margin-top:75px;padding-bottom:65px}.dima-end h2{font-size:clamp(55px,13vw,82px);margin:48px 0}.dima-end>div{flex-direction:column;align-items:start;gap:6px}.dima-end a{font-size:10px}}
+@media(max-width:1050px){.dima-overview-grid,.dima-visual-grid,.dima-photo-heading,.dima-mobile-grid{grid-template-columns:1fr;gap:35px}.dima-visual-grid{min-height:auto}.dima-visual-statement{min-height:375px}.dima-visual-copy{gap:28px}.dima-photo-grid{gap:16px;padding:35px 25px}.dima-mobile-grid{gap:48px}}
+@media(max-width:560px){.dima-hero-top{font-size:9px}.dima-hero-top{flex-wrap:wrap;gap:8px}.dima-facts{margin-top:35px;gap:26px 18px}.dima-visual-statement{min-height:290px;padding:30px 20px}.dima-visual-statement>span{font-size:clamp(52px,12vw,72px)}.dima-visual-copy blockquote{font-size:40px}.dima-photo-grid{grid-template-columns:1fr;gap:25px;padding:27px 45px}.dima-photo-grid figure{width:100%;margin:0!important;transform:none!important}.dima-gallery-nav{flex-wrap:wrap}.dima-end>div{flex-direction:column;align-items:start;gap:6px}.dima-end a{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.dima-photo-grid figure{transform:none}}
-
-.dima-cover-sea img{aspect-ratio:1.3;object-position:center 50%}
-
-
-/* V2 — same visual language as the published «НЕ НА ЗАКАЗ»: black, cream, orange and bold Geologica */
 .dima-case{--ink:#f5f1e9;--muted:#b4aaa0;--line:#393733;--aqua:#f2793a;background:#0d0e0d}
-.dima-case .site-shell{max-width:1300px}
 .dima-hero-top{border-color:#70635c;color:#c6b9ae}
-.dima-headline h1,.dima-end h2{font-family:Geologica,Montserrat,Arial,sans-serif;font-weight:900;letter-spacing:-.05em;color:#f1e9df}
-.dima-headline h1 span{color:#f2793a}
-.dima-headline>p{color:#d2c4b8}
-.dima-cover-composition{background:#111210;color:#e9e1d9;padding:18px 22px 28px;grid-template-columns:1.4fr .7fr;gap:20px}
-.dima-cover-sea{align-self:start}.dima-cover-sea img{aspect-ratio:1.27;object-fit:cover;object-position:center;background:#12312f}
-.dima-cover-composition figcaption{color:#cfc4b8}
-.dima-square-capture{border:12px solid #ec7638;background:#090d0d;box-shadow:0 9px 20px #0009}
-.dima-square-capture img{object-position:center 45%}
-.dima-square-caption{background:#ec7638;color:#191613}
-.dima-cover-side-note{color:#ef8145;bottom:50px}
+.dima-end h2{color:#f1e9df}
 .dima-section{border-color:#353532}
 .dima-section-index>span{color:#f2793a}
 .dima-section-index h2{color:#e7c8ad}
-.dima-overview h3,.dima-real-site h3,.dima-visual-copy h3,.dima-photo-heading h3,.dima-mobile-grid h3,.dima-captures-heading h3{font-family:Geologica,Montserrat,Arial,sans-serif;font-weight:800;letter-spacing:-.065em;line-height:1.01}
-.dima-overview h3{font-size:clamp(51px,5.8vw,82px)}
-.dima-real-site h3{font-size:clamp(51px,5.5vw,80px)}
-.dima-visual-copy h3{font-size:clamp(47px,5vw,71px)}
-.dima-photo-heading h3,.dima-mobile-grid h3{font-size:clamp(45px,5.4vw,76px)}
-.dima-overview-grid>div>p,.dima-section-description,.dima-visual-copy>p,.dima-photo-heading>p,.dima-mobile-grid>div>p{color:#c2b9b0}
+.dima-overview-grid>div>p,.dima-visual-copy>p,.dima-photo-heading>p,.dima-mobile-grid>div>p{color:#c2b9b0}
 .dima-facts{border-top:1px solid #49423d;padding-top:28px}
 .dima-facts dd{color:#eee7df}
-.dima-browser{border:1px solid #554d44;background:#191919;box-shadow:0 20px 80px #0009}
-.dima-browser-bar{background:#d8cfc3;border-color:#aba297;color:#37312d}
-.dima-browser-bar>span:nth-child(2){color:#514d47}
-.dima-browser-window{background:#272728}
-.dima-browser-action{background:#eb793a;color:#151210;font-weight:600}
-.dima-browser-action:hover{background:#f7a368}
 .dima-visual-statement{background:#ec7638;color:#1b1310}
 .dima-visual-statement>span{font-weight:900;font-size:clamp(68px,8.1vw,116px);letter-spacing:-.06em}
 .dima-accent{color:#fbe6c8}
@@ -109,278 +52,68 @@
 .dima-visual-copy blockquote{font-family:Geologica,Arial,sans-serif;font-weight:500;color:#f1e7dd;border-color:#f2793a;line-height:1.18;font-size:clamp(31px,3.1vw,47px)}
 .dima-photo-grid{background:transparent;border:1px solid #393733;padding:47px 36px 46px;gap:38px}
 .dima-photo-grid figure{background:#d8cfc3;padding:12px 12px 27px;box-shadow:0 12px 22px #0008}
-.dima-photo-polaroid figcaption{color:#24211d;font-weight:500}
+.dima-photo-polaroid figcaption{color:#24211d}
 .dima-gallery-nav a,.dima-mobile-grid a,.dima-end a{border-color:#f2793a}
 .dima-end h2 span{color:#f2793a}
-.dima-captures{padding-top:24px;margin-top:110px}
-.dima-captures-heading{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:7%;margin-bottom:45px}
-.dima-captures-heading h3{font-size:clamp(44px,5.2vw,72px);margin:0}
-.dima-captures-heading p{font-size:16px;line-height:1.85;color:#c2b9b0;max-width:610px;margin:0}
-.dima-capture-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
-.dima-capture-figure{margin:0;min-width:0;border:1px solid #5a5148;background:#191919}
-.dima-capture-frame{position:relative;aspect-ratio:.95;overflow:hidden;background:#1b1c1a}
-.dima-capture-frame iframe,.dima-capture-frame img{width:100%;height:100%;position:absolute;inset:0;border:0;object-fit:cover;object-position:top}
-.dima-capture-frame iframe{background:#171717}
-.dima-capture-figure figcaption{color:#e8d9cb;padding:15px 17px;font-size:10px;letter-spacing:.1em;border-top:1px solid #383531}
-.dima-mobile-shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;z-index:0}
-.dima-device-island{z-index:2}
-.dima-device{background:#1a1c1b;border-color:#5b534c}
-.dima-case :is(.dima-capture-figure,.dima-browser) a:focus-visible{outline-color:#f2793a}
-@media(min-width:1100px){.dima-cover-side-note{right:37px;bottom:32px}}
-@media(max-width:1050px){
-  .dima-captures-heading{grid-template-columns:1fr;gap:20px}
-  .dima-capture-grid{gap:15px}
-  .dima-overview h3,.dima-real-site h3,.dima-photo-heading h3,.dima-mobile-grid h3{font-size:clamp(50px,8vw,68px)}
-  .dima-cover-composition{grid-template-columns:1.32fr .7fr}
-}
 @media(max-width:560px){
-  .dima-headline h1{font-size:clamp(60px,13.8vw,88px);line-height:.91}
-  .dima-cover-composition{padding:9px;gap:10px}
-  .dima-cover-sea img{aspect-ratio:1.16}
-  .dima-square-capture{border-width:7px}
-  .dima-square-caption{font-size:6px}
-  .dima-captures{margin-top:65px}
-  .dima-captures-heading h3{font-size:clamp(42px,11vw,62px)}
-  .dima-captures-heading p{font-size:13px}
-  .dima-capture-grid{grid-template-columns:1fr;gap:27px}
-  .dima-capture-frame{aspect-ratio:1.14}
   .dima-photo-grid{padding:25px 35px;gap:27px}
   .dima-visual-statement{background:#ec7638}
   .dima-visual-statement>span{font-size:clamp(50px,12vw,78px)}
   .dima-visual-copy blockquote{font-size:32px}
 }
-
-
-/* Stable, in-repository previews: original source photos, never third-party embeds. */
-.dima-browser-window,.dima-capture-frame,.dima-device{isolation:isolate}
-.dima-static-preview{position:absolute;inset:0;overflow:hidden;background:#101111;color:#efe8df;font-family:Geologica,Montserrat,Arial,sans-serif;text-align:left}
-.dima-browser-window .dima-static-preview img,
-.dima-capture-frame .dima-static-preview img{position:static;inset:auto;display:block;border:0;max-width:none}
-.dima-browser-window>.dima-rendered-shot,
-.dima-capture-frame>.dima-rendered-shot,
-.dima-device>.dima-rendered-shot{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center top;z-index:2;background:#101111}
-.dima-browser-window>.dima-browser-action{z-index:3}
-.dima-browser-window iframe,.dima-capture-frame iframe,.dima-device iframe{display:none!important}
-.dima-static-home{padding:clamp(13px,3.5%,40px);background:#131312}
-.dima-static-home .dima-static-nav{display:flex;justify-content:space-between;align-items:center;gap:15px;padding-bottom:clamp(12px,3%,25px);border-bottom:1px solid #59514a;color:#eee8df;font:500 clamp(8px,1.05vw,13px)/1.3 Montserrat,Arial,sans-serif;letter-spacing:.06em}
-.dima-static-home .dima-static-nav>span{font-size:.78em;color:#aaa49c;text-align:right}
-.dima-static-kicker,.dima-static-home .dima-static-kicker{display:flex;justify-content:space-between;gap:8px;color:#b1a89e;font:400 clamp(9px,.95vw,13px)/1.35 Montserrat,Arial,sans-serif;letter-spacing:.12em}
-.dima-static-home .dima-static-kicker{padding-top:clamp(18px,4.5%,38px)}
-.dima-static-title{font:800 clamp(70px,10.1vw,154px)/1.01 Geologica,Montserrat,Arial,sans-serif;letter-spacing:-.035em;margin:clamp(12px,3%,28px) 0 8px}
-.dima-static-title span{font-size:.45em;color:#f17b3d;vertical-align:top;display:inline-block;margin-left:.15em}
-.dima-static-subtitle{font-size:clamp(12px,1.7vw,23px);color:#c8bdb0;line-height:1.4;margin-bottom:clamp(15px,3%,36px)}
-.dima-static-picture-row{display:grid;grid-template-columns:1.32fr .72fr;gap:clamp(6px,1.3vw,18px);height:41%;max-height:350px}
-.dima-static-picture-row>img{width:100%!important;height:100%!important;object-fit:cover}
-.dima-static-picture-row>img:last-child{aspect-ratio:1;object-position:center}
-.dima-static-photo-footer{display:flex;justify-content:space-between;color:#bdb3a7;font:500 clamp(8px,.9vw,11px)/1.35 Montserrat,Arial,sans-serif;letter-spacing:.1em;padding-top:9px}
-.dima-static-archive,.dima-static-about{padding:clamp(15px,5.5%,42px);background:#191818}
-.dima-static-archive h4,.dima-static-about h4{color:#f5eee7;font:800 clamp(45px,5.7vw,86px)/1.04 Geologica,Montserrat,Arial,sans-serif;letter-spacing:-.025em;margin:12px 0}
-.dima-static-archive>p,.dima-static-about>p{font:400 clamp(10px,1.15vw,15px)/1.55 Montserrat,Arial,sans-serif;color:#bcb1a6;max-width:560px;margin:5px 0 18px}
-.dima-static-tags{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 23px}
-.dima-static-tags>span{border:1px solid #78716c;border-radius:30px;font:400 clamp(8px,.75vw,11px)/1.2 Montserrat,Arial,sans-serif;letter-spacing:.04em;padding:7px 10px;color:#eee1d5}
-.dima-static-archive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.8vw,20px);align-items:start}
-.dima-static-archive-grid figure{margin:0;background:#dfd7cc;color:#24201e;min-width:0;padding:clamp(4px,.9vw,12px)}
-.dima-static-archive-grid img{width:100%;aspect-ratio:.85;object-fit:cover}
-.dima-static-archive-grid figcaption{color:#34302b;font:500 clamp(7px,.7vw,11px)/1.4 Montserrat,Arial,sans-serif;padding:10px 0 1px}
-.dima-static-archive-grid figure:nth-child(2){transform:rotate(3deg);margin-top:14px}
-.dima-static-archive-grid figure:nth-child(3){transform:rotate(-2deg);margin-top:8px}
-.dima-static-about{display:flex;flex-direction:column}
-.dima-static-about-kicker{font:400 clamp(8px,.75vw,11px)/1.4 Montserrat,Arial,sans-serif;color:#ad9283;letter-spacing:.09em;margin-top:18px}
-.dima-static-about h4{font-size:clamp(41px,6vw,94px);margin:24px 0 14px}
-.dima-static-about h4 span{color:#f27b3b}
-.dima-static-about>p{width:68%;max-width:400px}
-.dima-static-about-photo{position:absolute;right:6%;bottom:5%;width:36%;height:61%;display:flex;flex-direction:column;align-items:end}
-.dima-static-about-photo img{width:100%;height:100%;object-fit:cover}
-.dima-static-about-photo span{font-size:9px;letter-spacing:.08em;margin-top:10px;color:#e2d2c1}
-.dima-static-mobile{padding:50px 22px 20px;background:#121211;overflow:hidden}
-.dima-static-mobile .dima-static-nav{display:flex;justify-content:space-between;align-items:center;color:#e7e1d8;font-size:10px;letter-spacing:.07em;padding-bottom:23px;border-bottom:1px solid #645f58}
-.dima-static-mobile>.dima-static-nav b{font-size:19px}
-.dima-static-mobile>p{font-size:8px;letter-spacing:.14em;color:#c1b6a9;margin:25px 0 13px}
-.dima-static-mobile h4{font:900 52px/1.05 Geologica,Montserrat,Arial,sans-serif;letter-spacing:-.035em;margin:0 0 13px}
-.dima-static-mobile h4 span{color:#f1793a}
-.dima-static-mobile>span{font-size:12px;color:#c8bbb0}
-.dima-static-mobile figure{margin:24px 0 0}
-.dima-static-mobile figure img{display:block;width:100%;height:170px;object-fit:cover}
-.dima-static-mobile figcaption{font-size:9px;color:#c2b6aa;margin-top:7px;letter-spacing:.06em}
-.dima-static-mobile-cat img{aspect-ratio:1}
-.dima-device>.dima-rendered-shot{z-index:1}
-.dima-device-island{z-index:3}
-/* Typography: heavy Geologica needs more tracking and larger line boxes. */
-.dima-headline h1{line-height:1.02;letter-spacing:-.026em;font-weight:800}
-.dima-overview h3,.dima-real-site h3,.dima-visual-copy h3,.dima-photo-heading h3,.dima-mobile-grid h3,.dima-captures-heading h3{line-height:1.17;letter-spacing:-.023em;font-weight:700;text-wrap:balance;overflow-wrap:normal}
+.dima-overview h3,.dima-visual-copy h3,.dima-photo-heading h3,.dima-mobile-grid h3{text-wrap:balance;overflow-wrap:normal}
 .dima-visual-statement>span{font-weight:800;letter-spacing:-.027em;line-height:1.1}
-.dima-end h2{font-weight:800;line-height:1.16;letter-spacing:-.028em}
 .dima-visual-copy blockquote{letter-spacing:-.02em;line-height:1.2}
-@media(max-width:1050px){
- .dima-static-title{font-size:clamp(55px,9.5vw,104px)}
- .dima-static-archive h4,.dima-static-about h4{font-size:clamp(40px,6vw,67px)}
-}
 @media(max-width:560px){
- .dima-headline h1{line-height:1.08;letter-spacing:-.022em}
- .dima-overview h3,.dima-visual-copy h3,.dima-photo-heading h3,.dima-mobile-grid h3,.dima-captures-heading h3{font-size:clamp(38px,10.8vw,51px);line-height:1.18;letter-spacing:-.018em}
- .dima-real-site h3{font-size:clamp(41px,11.5vw,49px);line-height:1.2;letter-spacing:-.016em}
- .dima-end h2{font-size:clamp(44px,12vw,61px);line-height:1.19;letter-spacing:-.014em;margin:46px 0 43px}
  .dima-visual-statement>span{font-size:clamp(43px,11.2vw,67px);line-height:1.12;letter-spacing:-.018em}
- .dima-static-home{padding:11px}
- .dima-static-home .dima-static-nav{font-size:6.5px;padding-bottom:8px}
- .dima-static-home .dima-static-kicker{font-size:6px;padding-top:15px}
- .dima-static-title{font-size:clamp(32px,11vw,60px);line-height:1.08;margin:13px 0 7px}
- .dima-static-subtitle{font-size:9px;margin:9px 0 15px}
- .dima-static-picture-row{height:36%;gap:7px}
- .dima-static-photo-footer{font-size:6px}
- .dima-static-archive,.dima-static-about{padding:17px}
- .dima-static-archive h4,.dima-static-about h4{font-size:clamp(31px,9vw,48px)}
- .dima-static-archive>p,.dima-static-about>p{font-size:9px}
- .dima-static-tags{margin:12px 0}
- .dima-static-tags span{font-size:6px;padding:5px}
- .dima-static-archive-grid{gap:9px}
- .dima-static-archive-grid figcaption{font-size:7px}
- .dima-static-about-photo{right:5%;width:35%;height:43%}
- .dima-static-about>p{width:63%}
 }
-
-
-
-/* 2026-10: case screens are original editorial elements, not misleading replica screenshots */
 .dima-case{--case-heading-ink:#f3ede5;--case-orange:#ef7b3e}
 .dima-case h1,.dima-case h2,.dima-case h3,.dima-case h4{font-kerning:normal;font-optical-sizing:auto}
-.dima-case .dima-headline h1{
-  font-family:Geologica,Montserrat,Arial,sans-serif;
-  font-size:clamp(72px,9.5vw,144px);
-  line-height:1.11;
-  letter-spacing:-.008em;
-  font-weight:800;
-}
 .dima-case .dima-overview h3,
-.dima-case .dima-real-site h3,
 .dima-case .dima-visual-copy h3,
 .dima-case .dima-photo-heading h3,
-.dima-case .dima-mobile-grid h3,
-.dima-case .dima-captures-heading h3{
-  font-family:Geologica,Montserrat,Arial,sans-serif;
-  font-weight:600;
-  font-size:clamp(43px,5vw,70px);
-  line-height:1.22;
-  letter-spacing:0;
+.dima-case .dima-mobile-grid h3{
   text-wrap:balance;
 }
-.dima-case .dima-section-index h2{letter-spacing:.105em}
 .dima-case .dima-visual-statement>span{
   font-weight:800;
   line-height:1.17;
   letter-spacing:0;
   font-size:clamp(65px,7.6vw,110px);
 }
-.dima-case .dima-end h2{
-  font-weight:800;
-  line-height:1.19;
-  letter-spacing:0;
-  font-size:clamp(68px,10vw,145px);
-}
-.dima-case .dima-visual-copy blockquote{line-height:1.32;letter-spacing:0}
-.dima-case-copy-pair{display:grid;grid-template-columns:1fr .84fr;gap:7%;align-items:start;margin-bottom:40px}
-.dima-case-copy-pair .dima-section-description{margin:6px 0 0;max-width:550px}
-.dima-editorial-feature{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.12fr) minmax(0,.64fr);gap:14px;padding:20px;min-height:390px;background:#191817;border:1px solid #433f3b;align-items:stretch}
-.dima-editorial-feature figure{margin:0;min-width:0;display:flex;flex-direction:column;gap:10px}
-.dima-editorial-feature figure>img{display:block;width:100%;height:100%;min-height:0;object-fit:cover}
-.dima-editorial-feature figcaption{font:500 10px/1.5 Montserrat,Arial,sans-serif;color:#c6b9ab;letter-spacing:.1em}
-.dima-editorial-left{display:flex;flex-direction:column;align-items:start;padding:20px 8px 7px 12px;min-width:0}
-.dima-editorial-overline{font:400 10px/1.45 Montserrat,Arial,sans-serif;color:#beaaa0;letter-spacing:.075em}
-.dima-editorial-display{font:800 clamp(45px,5.1vw,74px)/1.13 Geologica,Montserrat,Arial,sans-serif;letter-spacing:-.014em;margin:54px 0 14px;color:#f1ebe2}
-.dima-editorial-display>span{color:var(--case-orange);font-size:.5em;margin-left:.13em;vertical-align:top}
-.dima-editorial-left>p{font:400 clamp(13px,1.15vw,16px)/1.55 Montserrat,Arial,sans-serif;color:#e7ddd4}
-.dima-editorial-pullquote{font:400 10px/1.65 Montserrat,Arial,sans-serif;letter-spacing:.09em;color:#f0a278;margin-top:auto;max-width:240px}
-.dima-editorial-sea>img{object-position:48% center}
-.dima-editorial-cat>img{aspect-ratio:1;object-position:50% 45%;max-height:250px;flex:none}
-.dima-editorial-cat{align-self:start;margin-top:38px!important}
-.dima-editorial-feature+.dima-figure-note a:hover{color:var(--case-orange)}
-.dima-editorial-sections{display:grid;grid-template-columns:1.16fr .84fr;gap:24px}
-.dima-editorial-sections article{border:1px solid #423c37;background:#171615;min-width:0;padding:clamp(24px,3vw,42px);display:flex;flex-direction:column}
-.dima-editorial-section-head>span,.dima-editorial-section-head>p{font:400 11px/1.6 Montserrat,Arial,sans-serif;color:#b8a59a;letter-spacing:.105em;margin:0 0 18px}
-.dima-editorial-section-head>h4{font:700 clamp(43px,5vw,75px)/1.15 Geologica,Montserrat,Arial,sans-serif;letter-spacing:0;color:#f1ebe2;margin:0 0 24px}
-.dima-editorial-section-head>h4 span{color:var(--case-orange)}
-.dima-editorial-section-head>p{font-size:10px;max-width:380px}
-.dima-editorial-archive .dima-editorial-section-head>p{max-width:410px;color:#cfc2b6;letter-spacing:0;line-height:1.7;font-size:13px}
-.dima-editorial-archive-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:start;margin:22px 0 26px}
-.dima-editorial-archive-photos figure{margin:0;min-width:0;background:#e2d8cc;padding:7px 7px 11px;color:#26221e;transform:rotate(-1.5deg);box-shadow:0 9px 17px #0008}
-.dima-editorial-archive-photos figure:nth-child(2){transform:rotate(2deg);margin-top:14px}
-.dima-editorial-archive-photos figure:nth-child(3){transform:rotate(-1deg);margin-top:6px}
-.dima-editorial-archive-photos figure img{display:block;width:100%;height:clamp(140px,18vw,250px);object-fit:cover}
-.dima-editorial-archive-photos figcaption{font:500 9px/1.5 Montserrat,Arial,sans-serif;letter-spacing:.045em;padding-top:12px}
-.dima-editorial-action{display:inline-block;align-self:start;font:500 11px/1.5 Montserrat,Arial,sans-serif;letter-spacing:.07em;border-bottom:1px solid var(--case-orange);padding:10px 0;margin-top:auto}
-.dima-editorial-action:hover{color:var(--case-orange)}
-.dima-editorial-about blockquote{font:400 clamp(19px,2vw,26px)/1.55 Geologica,Montserrat,Arial,sans-serif;color:#d5c8bc;margin:14px 0 70px;border:0;padding:0}
-.dima-editorial-about .dima-editorial-section-head>h4{margin-top:26px}
-.dima-editorial-feature .dima-editorial-sea>img,.dima-editorial-feature .dima-editorial-cat>img{filter:none}
+.dima-case .dima-visual-copy blockquote{font:400 var(--lead)/1.16 var(--serif);letter-spacing:0}
 .dima-mobile-originals{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:12px;align-items:start;max-width:500px}
 .dima-mobile-originals figure{margin:0;background:#ded4c7;color:#302b26;padding:9px 9px 15px}
 .dima-mobile-originals figure:first-child{margin-top:34px}
 .dima-mobile-originals figure img{width:100%;height:230px;object-fit:cover;display:block}
 .dima-mobile-originals figure:last-child img{aspect-ratio:1;height:auto}
-.dima-mobile-originals figcaption{font:500 9px/1.55 Montserrat,Arial,sans-serif;letter-spacing:.09em;margin-top:12px}
 .dima-mobile-originals figure:nth-child(2){transform:rotate(3deg)}
-.dima-mobile-grid{grid-template-columns:1fr 420px;gap:7%}
+.dima-mobile-grid{grid-template-columns:1fr 420px;gap:var(--grid-gap) 7%}
 .dima-mobile-grid>div>p{margin-top:22px}
 @media(max-width:1050px){
-  .dima-case-copy-pair{grid-template-columns:1fr;gap:22px}
-  .dima-editorial-feature{grid-template-columns:1fr 1.05fr;min-height:0}
-  .dima-editorial-left{grid-column:1/-1;padding:14px 12px 20px}
-  .dima-editorial-display{font-size:clamp(60px,11vw,85px);margin:35px 0 13px}
-  .dima-editorial-pullquote{margin:12px 0 0}
-  .dima-editorial-cat{margin-top:0!important}
-  .dima-editorial-sea img{height:260px!important}
-  .dima-editorial-cat img{height:260px!important;max-height:none}
-  .dima-editorial-sections{grid-template-columns:1fr}
   .dima-mobile-grid{grid-template-columns:1fr}
 }
 @media(max-width:560px){
-  .dima-case .dima-headline h1{font-size:clamp(56px,13.5vw,82px);line-height:1.14;letter-spacing:0}
-  .dima-case .dima-overview h3,
-  .dima-case .dima-real-site h3,
-  .dima-case .dima-visual-copy h3,
-  .dima-case .dima-photo-heading h3,
-  .dima-case .dima-mobile-grid h3,
-  .dima-case .dima-captures-heading h3{font-size:clamp(35px,10vw,44px);line-height:1.28;letter-spacing:.008em;font-weight:600}
   .dima-case .dima-visual-statement>span{font-size:clamp(40px,11vw,60px);line-height:1.2;letter-spacing:.002em}
-  .dima-case .dima-end h2{font-size:clamp(42px,11.5vw,59px);line-height:1.24;letter-spacing:.007em;margin:50px 0}
-  .dima-case .dima-visual-copy blockquote{font-size:clamp(27px,8vw,35px);line-height:1.34}
-  .dima-case-copy-pair{margin-bottom:28px}
-  .dima-editorial-feature{gap:10px;padding:11px}
-  .dima-editorial-left{padding:12px 8px 17px}
-  .dima-editorial-overline{font-size:8px}
-  .dima-editorial-display{font-size:clamp(47px,12.3vw,66px);line-height:1.14;letter-spacing:0;margin:30px 0 12px}
-  .dima-editorial-feature figcaption{font-size:8px}
-  .dima-editorial-sea img,.dima-editorial-cat img{height:195px!important}
-  .dima-editorial-pullquote{font-size:8px;line-height:1.5}
-  .dima-editorial-sections article{padding:24px 18px}
-  .dima-editorial-section-head>h4{font-size:clamp(40px,10vw,51px);line-height:1.2;letter-spacing:.004em}
-  .dima-editorial-archive-photos{gap:8px;margin:20px 0 23px}
-  .dima-editorial-archive-photos figure{padding:5px 5px 9px}
-  .dima-editorial-archive-photos figure img{height:145px}
-  .dima-editorial-archive-photos figcaption{font-size:7px;letter-spacing:0}
-  .dima-editorial-about blockquote{font-size:19px;line-height:1.65;margin-bottom:40px}
-  .dima-figure-note{line-height:1.6}
+
   .dima-mobile-originals{max-width:360px;margin:0 auto}
   .dima-mobile-originals figure img{height:210px}
 }
-
-
-/* Actual screenshots supplied by the photographer: no external preview services or mock browsers */
 .dima-real-screens-intro{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.88fr);gap:7%;align-items:start;margin-bottom:48px}
-.dima-real-screens-intro h3{font-family:Geologica,Montserrat,Arial,sans-serif;font-size:clamp(45px,5.7vw,81px);font-weight:650;line-height:1.2;letter-spacing:0;margin:0}
-.dima-real-screens-intro p{font:400 16px/1.85 Montserrat,Arial,sans-serif;color:#c8bfb5;margin:0 0 21px;max-width:550px}
-.dima-real-screens-intro .dima-screens-note{font-size:12px;line-height:1.7;color:#9c948b}
+.dima-real-screens-intro h3{margin:0}
+.dima-real-screens-intro p{color:#c8bfb5;margin:0;max-width:550px}
+.dima-real-screens-intro .dima-screens-note{color:#9c948b}
 .dima-actual-screen{min-width:0;margin:0;display:flex;flex-direction:column;align-items:start}
 .dima-actual-screen>img{display:block;max-width:100%;width:100%;height:auto;object-fit:contain;object-position:top center;background:#191613;border:1px solid #433e39}
-.dima-actual-screen figcaption{font:400 11px/1.65 Montserrat,Arial,sans-serif;letter-spacing:.08em;color:#aaa098;text-transform:uppercase;margin-top:14px}
-.dima-actual-screen-home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:7%;align-items:start;background:#181614;border:1px solid #413934;padding:clamp(20px,4vw,55px)}
+.dima-actual-screen figcaption{color:#aaa098;text-transform:uppercase}
+.dima-actual-screen-home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:0 7%;align-items:start;background:#181614;border:1px solid #413934;padding:clamp(20px,4vw,55px)}
 .dima-actual-screen-home .dima-screen-copy{grid-column:1;grid-row:1;padding-top:30px}
 .dima-actual-screen-home>img{grid-column:2;grid-row:1;border-color:#5b5148;box-shadow:0 28px 45px #0007}
 .dima-actual-screen-home figcaption{grid-column:2;grid-row:2;margin:0}
 .dima-screen-copy{display:flex;flex-direction:column;align-items:start;gap:0}
 .dima-screen-index{color:#ee813e;font:500 12px/1.55 Montserrat,Arial,sans-serif;letter-spacing:.12em}
-.dima-screen-copy h4{font-family:Geologica,Montserrat,Arial,sans-serif;font-size:clamp(39px,4.1vw,59px);font-weight:650;line-height:1.2;letter-spacing:0;margin:30px 0}
-.dima-screen-copy p{font:400 16px/1.8 Montserrat,Arial,sans-serif;color:#cfc4b9;max-width:350px;margin:0 0 40px}
+.dima-screen-copy h4{margin:var(--grid-gap) 0 0}
+.dima-screen-copy p{color:#cfc4b9;max-width:350px;margin:0 0 40px}
 .dima-screen-copy a,.dima-screens-link{font:500 11px/1.6 Montserrat,Arial,sans-serif;letter-spacing:.1em;display:inline-block;border-bottom:1px solid #ee813e;padding:12px 0;text-transform:uppercase}
 .dima-screen-copy a:hover,.dima-screens-link:hover{color:#ff9961}
 .dima-screenshot-duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:32px;max-width:1130px;align-items:start;margin:0 auto}
@@ -389,39 +122,24 @@
 .dima-gallery-screens .dima-screens-link{margin:25px 0 0}
 .dima-actual-screen-about{max-width:650px;margin:0 auto}
 .dima-about-screen .dima-real-screens-intro{margin-bottom:42px}
-.dima-case .dima-section-index>h2{letter-spacing:.12em}
-.dima-case .dima-headline h1{letter-spacing:.002em;line-height:1.16}
-.dima-case .dima-photo-heading h3,.dima-case .dima-mobile-grid h3{letter-spacing:.004em;line-height:1.26}
-.dima-square-capture{aspect-ratio:1}
-.dima-square-capture>img{width:100%;height:100%;object-fit:cover}
 @media(max-width:1050px){
   .dima-real-screens-intro{grid-template-columns:1fr;gap:21px}
-  .dima-real-screens-intro h3{font-size:clamp(46px,7.1vw,69px)}
   .dima-actual-screen-home{grid-template-columns:minmax(0,.55fr) minmax(0,.85fr);gap:20px}
   .dima-actual-screen-home .dima-screen-copy{padding-top:0}
-  .dima-screen-copy h4{font-size:clamp(30px,4vw,46px)}
-  .dima-screen-copy p{font-size:13px}
 }
 @media(max-width:560px){
   .dima-real-screens-intro{gap:20px;margin-bottom:30px}
-  .dima-real-screens-intro h3{font-size:clamp(38px,10vw,53px);line-height:1.23;letter-spacing:.005em}
-  .dima-real-screens-intro p{font-size:13px;line-height:1.8}
-  .dima-real-screens-intro .dima-screens-note{font-size:11px}
   .dima-actual-screen-home{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding:15px}
   .dima-actual-screen-home .dima-screen-copy{padding:4px 5px 0}
-  .dima-screen-copy h4{font-size:clamp(33px,9vw,45px);line-height:1.25;letter-spacing:.004em;margin:22px 0}
-  .dima-screen-copy p{font-size:13px;margin:0 0 17px}
+  .dima-screen-copy h4{margin-bottom:0}
+  .dima-screen-copy p{margin:0 0 17px}
   .dima-actual-screen-home figcaption{margin:0 2px 4px}
   .dima-screenshot-duo{grid-template-columns:1fr;gap:35px}
   .dima-screenshot-duo .dima-actual-screen:nth-child(2){margin-top:0}
   .dima-actual-screen>img{width:100%;border-width:1px}
-  .dima-actual-screen figcaption{font-size:10px;line-height:1.6}
-  .dima-screens-link{font-size:10px}
+  .dima-screens-link{font-size:var(--meta)}
   .dima-about-screen .dima-real-screens-intro{margin-bottom:29px}
-  .dima-case .dima-headline h1{letter-spacing:.004em;line-height:1.18}
-  .dima-case .dima-end h2{letter-spacing:.008em;line-height:1.26}
 }
-
 
 /* Exact approved case artwork. No layered reconstructions, filters, cropping, or overlays. */
 .dima-case .dima-approved-hero {
@@ -453,4 +171,11 @@
 
 /* Square crop around the eye; preserve the original photograph. */
 .dima-mobile-originals figure:last-child img{aspect-ratio:1;object-fit:cover;object-position:50% 43%}
-.dima-case .dima-end>.dima-result{max-width:65ch;margin:0 0 36px;font:400 14px/1.85 Montserrat,Arial,sans-serif;letter-spacing:0;color:#c8bfb5}
+.dima-case .dima-end>.dima-result{max-width:65ch;margin:0 0 36px;color:#c8bfb5}
+
+.dima-case .dima-hero-top { border: 0; padding: 0 0 var(--paragraph-gap); }
+.dima-case .dima-visual-copy { gap: var(--paragraph-gap); }
+.dima-case .dima-visual-copy :is(p, p + p) { margin: 0; }
+.dima-mobile-originals { padding-inline: 8px; }
+.dima-case .dima-mobile-originals figure { min-width: 0; }
+.dima-case .dima-mobile-originals figcaption { overflow-wrap: anywhere; }

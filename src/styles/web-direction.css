@@ -5,7 +5,6 @@
 .project-filters button[aria-pressed="true"]{color:var(--ink);border-color:#c797ad}
 .project-filters button:focus-visible{outline:2px solid #d4a7b7;outline-offset:5px}
 .filter-status{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.project-info .project-description{margin-top:10px;line-height:1.65;font-size:11px;color:#b1aaad;max-width:44ch}
 .home-page .projects .section-heading{flex-wrap:wrap}
 .home-page .projects .section-heading span{font-size:12px;line-height:1.6}
 .work-intro{display:grid;grid-template-columns:1fr 1.2fr;gap:8%;margin:32px 0}
@@ -21,10 +20,16 @@
 .work-footer a{flex:none;min-height:44px}
 /* Touch devices must keep the same monochrome default as desktop. */
 @media(hover:none),(pointer:coarse){.project-card:hover .cover-photo{transform:none}}
-@media(max-width:700px){.work-intro{grid-template-columns:1fr;gap:24px}.work-formats{grid-template-columns:1fr;gap:22px}.work-footer{align-items:flex-start;flex-direction:column;gap:12px}.project-filters{gap:8px 18px}.project-filters button{font-size:11px}}
+@media(max-width:700px){.work-intro{grid-template-columns:1fr;gap:24px}.work-formats{grid-template-columns:1fr;gap:22px}.work-footer{align-items:flex-start;flex-direction:column;gap:12px}.project-filters{gap:4px clamp(8px,3vw,18px)}}
 
-/* Short labels carry the accent; long descriptions retain their reading color. */
+/* Project categories and the active filter share the plum accent. */
 .home-page .project-info .project-category,
 .home-page .project-filters button[aria-pressed="true"] { color: #c393a9; }
 .home-page .project-filters button[aria-pressed="true"] { border-color: #c393a9; }
 .home-page .project-info h3 { color: #eee9e7; }
+
+@media (max-width: 379px) {
+  .project-filters { justify-content: space-between; gap: 10px; }
+  .project-filters button { font-size: 11px; }
+  .project-filters button[data-filter="all"] span { display: none; }
+}

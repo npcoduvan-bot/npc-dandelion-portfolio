@@ -1,6 +1,7 @@
 ---
 import '../../styles/global.css';
 import '../../styles/levis-case.css';
+import CaseNav from '../../components/CaseNav.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import LevisFigure from '../../components/LevisFigure.astro';
 
@@ -90,7 +91,7 @@ const sections = [
     <title>Levi’s Sochi — реклама и соцсети · NPC Dandelion</title>
     <meta name="description" content="Графика для магазина Levi’s в Сочи: имиджевые коллажи, рекламные композиции и карточки моделей джинсов. Кейс NPC Dandelion." />
     <link rel="canonical" href="https://npc-dandelion-portfolio.pages.dev/projects/levis-sochi/" />
-    <link rel="preload" href="/fonts/portfolio/Bodoni-Moda-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="/fonts/portfolio/Cormorant-Garamond-Regular.ttf" as="font" type="font/ttf" crossorigin />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="Levi’s Sochi — Деним. В движении." />
     <meta property="og:description" content="Имиджевые коллажи, рекламная графика и карточки моделей джинсов. NPC Dandelion." />
@@ -98,13 +99,13 @@ const sections = [
     <meta property="og:image" content="https://npc-dandelion-portfolio.pages.dev/assets/levis/13014.jpg" />
     <meta property="og:image:alt" content="Деним разных оттенков и красный логотип Levi’s" />
   </head>
-  <body class="levis-case">
+  <body class="portfolio-case levis-case">
     <a class="skip-link" href="#main">К содержимому</a>
     <div class="site-shell">
       <SiteHeader />
       <main id="main">
-        <a class="levis-back" href="/#projects"><span aria-hidden="true">←</span> ВСЕ ПРОЕКТЫ</a>
-        <section class="levis-hero" aria-labelledby="case-title">
+        <CaseNav />
+        <section class="case-opening levis-hero" aria-labelledby="case-title">
           <div class="levis-hero-copy">
             <p class="levis-category">РЕКЛАМА<span class="levis-category-divider" aria-hidden="true"> / </span><br />СОЦСЕТИ</p>
             <h1 id="case-title">LEVI’S<br />SOCHI</h1>
@@ -114,8 +115,8 @@ const sections = [
           </div>
           <LevisFigure id="13014" width={1178} alt="Джинсы разных оттенков, крупные детали денима и красный логотип Levi’s" caption="01 / DENIM" priority columns={2} />
         </section>
-        <section class="levis-section" aria-labelledby="about-case">
-          <div class="levis-section-label"><span>01</span><h2 id="about-case">О ПРОЕКТЕ</h2></div>
+        <section class="chapter levis-section" aria-labelledby="about-case">
+          <div class="chapter-label levis-section-label"><span>01</span><h2 id="about-case">О ПРОЕКТЕ</h2></div>
           <div class="levis-about-grid">
             <h3 class="levis-display">Один бренд.<br />Разные ритмы.</h3>
             <div class="levis-copy">
@@ -130,15 +131,15 @@ const sections = [
           </div>
         </section>
         {sections.map((section) => (
-          <section class="levis-section" aria-labelledby={`${section.id}-title`}>
-            <div class="levis-section-label"><span>{section.number}</span><h2 id={`${section.id}-title`}>{section.label}</h2></div>
+          <section class="chapter levis-section" aria-labelledby={`${section.id}-title`}>
+            <div class="chapter-label levis-section-label"><span>{section.number}</span><h2 id={`${section.id}-title`}>{section.label}</h2></div>
             <h3 class="levis-display levis-section-title">{section.title}</h3>
             <div class:list={['levis-gallery', { 'levis-gallery-pair': section.columns === 2 }]}>
               {section.images.map((image) => <LevisFigure {...image} columns={section.columns} />)}
             </div>
           </section>
         ))}
-        <section class="levis-closing" aria-labelledby="thanks-title">
+        <section class="case-finish levis-closing" aria-labelledby="thanks-title">
           <p class="levis-category">LEVI’S SOCHI / SELECTED WORK</p>
           <h2 id="thanks-title">Спасибо<br />за просмотр</h2>
           <div class="levis-closing-links"><a href="/#projects">← Все проекты</a><a href="/projects/noir-coffee/">NOIR COFFEE <span aria-hidden="true">→</span></a></div>

@@ -1,0 +1,16 @@
+---
+interface Props {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+}
+const { src, width, height, alt, caption } = Astro.props;
+---
+<figure class="case-screen">
+  <a href={src} data-screen target="_blank" rel="noopener" aria-label={`Увеличить. ${caption}`}>
+    <img {src} {width} {height} {alt} loading="lazy" decoding="async" />
+  </a>
+  <figcaption>{caption}</figcaption>
+</figure>

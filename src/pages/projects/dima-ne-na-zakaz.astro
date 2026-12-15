@@ -2,6 +2,7 @@
 import '../../styles/global.css';
 import '../../styles/dima-case.css';
 import LiveProject from '../../components/LiveProject.astro';
+import CaseNav from '../../components/CaseNav.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 const live = 'https://dima-ne-na-zakaz.pages.dev/';
 const archive = `${live}#archive`;
@@ -10,6 +11,7 @@ const archive = `${live}#archive`;
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
+  <link rel="preload" href="/fonts/portfolio/Cormorant-Garamond-Regular.ttf" as="font" type="font/ttf" crossorigin />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#090909" />
   <meta name="description" content="НЕ НА ЗАКАЗ — веб-дизайн авторского фотопортфолио Димы. Концепция арт-проекта, типографика, галерея, мобильная адаптация. Кейс NPC Dandelion." />
@@ -21,14 +23,14 @@ const archive = `${live}#archive`;
   <meta property="og:image" content="https://npc-dandelion-portfolio.pages.dev/assets/dima/dima-approved-cover.jpg" />
   <title>НЕ НА ЗАКАЗ — сайт Димы · NPC Dandelion</title>
 </head>
-<body class="dima-case">
+<body class="portfolio-case dima-case">
 <a class="skip-link" href="#main">К содержимому</a>
 <div class="site-shell">
   <SiteHeader />
   <main id="main">
-    <nav class="dima-toolbar" aria-label="Навигация по кейсу"><a href="/#projects">← ВСЕ ПРОЕКТЫ</a><a href={live} target="_blank" rel="noopener noreferrer">ПОСМОТРЕТЬ САЙТ ↗</a></nav>
+    <CaseNav live={live} />
 
-    <section class="dima-hero" aria-labelledby="case-title">
+    <section class="case-opening dima-hero" aria-labelledby="case-title">
       <div class="dima-hero-top"><span>WEB DESIGN / 2026</span><span>ЛИЧНЫЙ ФОТОАРХИВ</span></div>
       <h1 id="case-title" class="dima-sr-only">Дима — не на заказ</h1>
       <figure class="dima-approved-hero">
@@ -37,8 +39,8 @@ const archive = `${live}#archive`;
       <p class="dima-figure-note">01 / ПРЕЗЕНТАЦИЯ ПРОЕКТА · ФОТОГРАФИИ ДИМЫ</p>
     </section>
 
-    <section class="dima-section dima-overview" aria-labelledby="about-case">
-      <div class="dima-section-index"><span>01</span><h2 id="about-case">ЗАДАЧА</h2></div>
+    <section class="chapter dima-section dima-overview" aria-labelledby="about-case">
+      <div class="chapter-label dima-section-index"><span>01</span><h2 id="about-case">ЗАДАЧА</h2></div>
       <div class="dima-overview-grid">
         <h3>Снимать.<br />Просто так.</h3>
         <div>
@@ -54,13 +56,13 @@ const archive = `${live}#archive`;
       </div>
     </section>
 
-    <section class="dima-section dima-real-screens" aria-labelledby="screens-title">
-      <div class="dima-section-index"><span>02</span><h2 id="screens-title">ЭКРАНЫ САЙТА</h2></div>
+    <section class="chapter dima-section dima-real-screens" aria-labelledby="screens-title">
+      <div class="chapter-label dima-section-index"><span>02</span><h2 id="screens-title">ЭКРАНЫ САЙТА</h2></div>
       <div class="dima-real-screens-intro">
         <h3>Никаких<br />«Записаться».</h3>
         <div>
           <p>Открываешь сайт, а тебя никто никуда не зовёт. Огромное «НЕ НА ЗАКАЗ», два снимка и короткое «Я так вижу мир». Дальше — всё, что Дима наснимал.</p>
-          <p class="dima-screens-note">Это настоящие скриншоты опубликованного сайта, снятые с телефона. Убраны только панели браузера и телефона. Главный экран снят после обновления сайта: карточка кота теперь квадратная.</p>
+          <p class="dima-screens-note">На скриншотах показана мобильная версия сайта без панелей браузера.</p>
         </div>
       </div>
       <figure class="dima-actual-screen dima-actual-screen-home">
@@ -70,15 +72,15 @@ const archive = `${live}#archive`;
       </figure>
     </section>
 
-    <section class="dima-section" aria-labelledby="dima-live-title">
-      <div class="dima-section-index"><span>03</span><h2 id="dima-live-title">РЕАЛИЗАЦИЯ</h2></div>
+    <section class="chapter dima-section" aria-labelledby="dima-live-title">
+      <div class="chapter-label dima-section-index"><span>03</span><h2 id="dima-live-title">РЕАЛИЗАЦИЯ</h2></div>
       <p>На большом экране фотографии и типографика складываются в свободную композицию. В галерее можно выбрать тему или довериться кнопке «Мне повезёт». Полароидные рамки объединяют разные сюжеты, не выстраивая их в строгий каталог.</p>
       <p>Ирония работает и в навигации: пункт «Услуги» открывает окно «Услуг нет» и возвращает к фотографиям. Увеличение кадра и переход между снимками помогают рассматривать архив без лишних переходов по страницам.</p>
       <LiveProject url={live} title="Опубликованный сайт Димы — главная и фотогалерея" />
     </section>
 
-    <section class="dima-section dima-gallery-screens" aria-labelledby="gallery-screens-title">
-      <div class="dima-section-index"><span>04</span><h2 id="gallery-screens-title">ФОТОАРХИВ / ГАЛЕРЕЯ</h2></div>
+    <section class="chapter dima-section dima-gallery-screens" aria-labelledby="gallery-screens-title">
+      <div class="chapter-label dima-section-index"><span>04</span><h2 id="gallery-screens-title">ФОТОАРХИВ / ГАЛЕРЕЯ</h2></div>
       <div class="dima-real-screens-intro">
         <h3>Ну, вот<br />фотки.</h3>
         <p>У галереи нет единой темы. Тут и водопад, и мотоциклы, и божья коровка. Зато есть фильтры, полароидные карточки и кнопка «Мне повезёт» — если хочется выбрать кадр наугад.</p>
@@ -96,8 +98,8 @@ const archive = `${live}#archive`;
       <a class="dima-screens-link" href={archive} target="_blank" rel="noopener noreferrer">ПОСМОТРЕТЬ ВСЮ ГАЛЕРЕЮ ↗</a>
     </section>
 
-    <section class="dima-section dima-about-screen" aria-labelledby="about-screen-title">
-      <div class="dima-section-index"><span>05</span><h2 id="about-screen-title">ЕЩЁ НЕМНОГО О ДИМЕ</h2></div>
+    <section class="chapter dima-section dima-about-screen" aria-labelledby="about-screen-title">
+      <div class="chapter-label dima-section-index"><span>05</span><h2 id="about-screen-title">ЕЩЁ НЕМНОГО О ДИМЕ</h2></div>
       <div class="dima-real-screens-intro">
         <h3>И да, он не<br />берёт заказы.</h3>
         <p>Вместо серьёзного рассказа о себе — переписка с короткими ответами. Вместо формы записи — Telegram и честное «Но фотографировать вас я не буду».</p>
@@ -108,8 +110,8 @@ const archive = `${live}#archive`;
       </figure>
     </section>
 
-    <section class="dima-section dima-visual" aria-labelledby="visual-system">
-      <div class="dima-section-index"><span>06</span><h2 id="visual-system">КОНЦЕПЦИЯ / ВИЗУАЛЬНЫЙ ЯЗЫК</h2></div>
+    <section class="chapter dima-section dima-visual" aria-labelledby="visual-system">
+      <div class="chapter-label dima-section-index"><span>06</span><h2 id="visual-system">КОНЦЕПЦИЯ / ВИЗУАЛЬНЫЙ ЯЗЫК</h2></div>
       <div class="dima-visual-grid">
         <div class="dima-visual-statement"><span>УСЛУГ<br />НЕТ<span class="dima-accent">.</span></span><small>Лучше посмотрите фотографии.</small></div>
         <div class="dima-visual-copy">
@@ -121,24 +123,24 @@ const archive = `${live}#archive`;
       </div>
     </section>
 
-    <section class="dima-section dima-photos" aria-labelledby="photo-archive">
-      <div class="dima-section-index"><span>07</span><h2 id="photo-archive">ФОТОАРХИВ</h2></div>
+    <section class="chapter dima-section dima-photos" aria-labelledby="photo-archive">
+      <div class="chapter-label dima-section-index"><span>07</span><h2 id="photo-archive">ФОТОАРХИВ</h2></div>
       <div class="dima-photo-heading"><h3>Всё подряд.<br />И это хорошо.</h3><p>Здесь рядом живут горы, мотоциклы, насекомые и море. У каждой фотографии — молочная рамка, номер, категория и своё место в немного беспорядочной ленте.</p></div>
       <div class="dima-photo-grid">
         <figure class="dima-photo-polaroid rotate-left"><img src="/assets/dima/mountains.jpg" alt="Снежные вершины под облаками — фотография Димы" loading="lazy" width="960" height="1280" /><figcaption>№ 01 / ВОКРУГ</figcaption></figure>
-        <figure class="dima-photo-polaroid rotate-right"><img src="/assets/dima/moto.jpg" alt="Мотоциклист у моря на закате — фотография Димы" loading="lazy" width="960" height="1280" /><figcaption>№ 02 / ТЕХНИКА</figcaption></figure>
+        <figure class="dima-photo-polaroid rotate-right"><img src="/assets/dima/moto.jpg" alt="Мотоциклист у моря на закате — фотография Димы" loading="lazy" width="1025" height="1535" /><figcaption>№ 02 / ТЕХНИКА</figcaption></figure>
         <figure class="dima-photo-polaroid rotate-light"><img src="/assets/dima/details.jpg" alt="Божья коровка у кнопок лифта — фотография Димы" loading="lazy" width="960" height="1280" /><figcaption>№ 03 / ДЕТАЛИ</figcaption></figure>
       </div>
       <div class="dima-gallery-nav"><span>Выборка из фотосерии Димы</span><a href={archive} target="_blank" rel="noopener noreferrer">ВСЯ ГАЛЕРЕЯ ↗</a></div>
     </section>
 
-    <section class="dima-section dima-mobile" aria-labelledby="mobile-site">
-      <div class="dima-section-index"><span>08</span><h2 id="mobile-site">МОБИЛЬНАЯ ВЕРСИЯ</h2></div>
+    <section class="chapter dima-section dima-mobile" aria-labelledby="mobile-site">
+      <div class="chapter-label dima-section-index"><span>08</span><h2 id="mobile-site">МОБИЛЬНАЯ ВЕРСИЯ</h2></div>
       <div class="dima-mobile-grid">
         <div>
           <h3>На телефоне<br />тоже работает.</h3>
           <p>Большие заголовки, фотографии и короткие подписи остаются. Меняется только компоновка: на небольшом экране удобнее листать всё по одной карточке.</p>
-          <p>Выше — четыре настоящих мобильных скриншота сайта. Здесь оставила несколько исходных кадров, которые хорошо показывают, как подбиралась композиция.</p>
+          <p>Для первого экрана я поставила рядом два кадра. Яхта на фоне моря задаёт масштаб, а взгляд кота в квадратной рамке притягивает внимание.</p>
           <a href={live} target="_blank" rel="noopener noreferrer">ОТКРЫТЬ МОБИЛЬНЫЙ САЙТ ↗</a>
         </div>
         <div class="dima-mobile-originals">
@@ -148,7 +150,7 @@ const archive = `${live}#archive`;
       </div>
     </section>
 
-    <section class="dima-end" aria-labelledby="end-heading">
+    <section class="case-finish dima-end" aria-labelledby="end-heading">
       <p>НЕ НА ЗАКАЗ / 2026</p>
       <h2 id="end-heading">НУ ВОТ.<br />И <span>САЙТ.</span></h2>
       <p class="dima-result">Результат — работающий фотоархив с фильтрами, случайным выбором кадра, просмотром фотографий и мобильной версией. Посетитель знакомится с автором через его снимки и интонацию сайта — без предложения заказать съёмку.</p>

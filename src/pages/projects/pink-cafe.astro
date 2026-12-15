@@ -1,6 +1,7 @@
 ---
 import '../../styles/global.css';
 import '../../styles/pink-case.css';
+import CaseNav from '../../components/CaseNav.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import PinkFigure from '../../components/PinkFigure.astro';
 import PinkProcessVideo from '../../components/PinkProcessVideo.astro';
@@ -28,17 +29,14 @@ const printPairs = [
     <meta property="og:image" content="https://npc-dandelion-portfolio.pages.dev/assets/pink/interior-wall-final.webp" />
     <meta property="og:image:alt" content="Розовый интерьер кофейни с тропическими мотивами — ИИ-визуализация на основе фотографии" />
   </head>
-  <body class="pink-case">
+  <body class="portfolio-case pink-case">
     <a class="skip-link" href="#main">К содержимому</a>
     <div class="site-shell">
       <SiteHeader />
       <main id="main">
-        <div class="pink-toolbar">
-          <a href="/#projects"><span aria-hidden="true">←</span> ВСЕ ПРОЕКТЫ</a>
-          <a href={pdf} download>СКАЧАТЬ КЕЙС <span class="pdf-size">PDF · 7,1 МБ</span><span aria-hidden="true">↓</span></a>
-        </div>
+        <CaseNav pdf={pdf} size="7,1 МБ" />
 
-        <section class="pink-hero" aria-labelledby="case-title">
+        <section class="case-opening pink-hero" aria-labelledby="case-title">
           <div class="pink-hero-heading">
             <p class="pink-category">ВКУС КОФЕ<br />ВИЗУАЛЬНОЕ<br />ОФОРМЛЕНИЕ</p>
             <div><h1 id="case-title">Розовая кофейня</h1><p class="pink-subtitle">Розовый. Тропики. Кофе.</p></div>
@@ -46,16 +44,16 @@ const printPairs = [
           <PinkFigure name="interior-wall-final" width={1536} height={1152} priority alt="Интерьер кофейни: розовая стена с фламинго и тропической листвой, зеркала и тёплый свет" caption="Визуализация на основе фотографии с доработкой ИИ" />
         </section>
 
-        <section class="pink-section pink-about" aria-labelledby="about-case">
-          <div class="pink-section-label"><span>01</span><h2 id="about-case">О ПРОЕКТЕ</h2></div>
+        <section class="chapter pink-section pink-about" aria-labelledby="about-case">
+          <div class="chapter-label pink-section-label"><span>01</span><h2 id="about-case">О ПРОЕКТЕ</h2></div>
           <div class="pink-about-grid">
             <div><h3 class="pink-display">От стены<br />до визитки.</h3><p class="pink-credit">NPC ODUVAN / ВИЗУАЛЬНОЕ ОФОРМЛЕНИЕ</p></div>
             <div class="pink-copy"><p>Ручная роспись стен, интерьерные визуализации и печатные материалы для «Вкус кофе». Фламинго, растительные мотивы и пастельные оттенки связывают пространство и его графическое оформление.</p><p>Задача — перенести характер кофейни со стен на повседневные носители. Моя роль — роспись и графический дизайн: от рисунка в интерьере до печатных макетов.</p><dl class="pink-scope"><dt>СОСТАВ ПРОЕКТА</dt><dd>Роспись / интерьер / меню / табличка / визитка / флаер</dd></dl><p>Результат — единое оформление пространства и печатных материалов. Ниже — интерьерные визуализации, процесс росписи, макеты и фотографии изготовленных носителей.</p></div>
           </div>
         </section>
 
-        <section class="pink-section" aria-labelledby="interior-title">
-          <div class="pink-section-label"><span>02</span><h2 id="interior-title">ИНТЕРЬЕР</h2></div>
+        <section class="chapter pink-section" aria-labelledby="interior-title">
+          <div class="chapter-label pink-section-label"><span>02</span><h2 id="interior-title">ИНТЕРЬЕР</h2></div>
           <h3 class="pink-heading">Одно пространство, разные ракурсы</h3>
           <p class="pink-intro">Розовая стена, дерево, абстрактная графика и мягкий свет.</p>
           <div class="pink-interiors">
@@ -65,8 +63,8 @@ const printPairs = [
           <p class="pink-note">Визуализации на основе фотографий с доработкой ИИ</p>
         </section>
 
-        <section class="pink-section" aria-labelledby="process-title">
-          <div class="pink-section-label"><span>03</span><h2 id="process-title">РУЧНАЯ РОСПИСЬ</h2></div>
+        <section class="chapter pink-section" aria-labelledby="process-title">
+          <div class="chapter-label pink-section-label"><span>03</span><h2 id="process-title">РУЧНАЯ РОСПИСЬ</h2></div>
           <h3 class="pink-heading">От кисти к пространству</h3>
           <p class="pink-intro">Фламинго и тропическая листва появляются на стене постепенно: от цветовых пятен к контуру и деталям.</p>
           <div class="pink-process-videos">
@@ -76,8 +74,8 @@ const printPairs = [
           <p class="pink-note">Видео процесса ручной росписи</p>
         </section>
 
-        <section class="pink-section" aria-labelledby="system-title">
-          <div class="pink-section-label"><span>04</span><h2 id="system-title">ВИЗУАЛЬНАЯ СИСТЕМА</h2></div>
+        <section class="chapter pink-section" aria-labelledby="system-title">
+          <div class="chapter-label pink-section-label"><span>04</span><h2 id="system-title">ВИЗУАЛЬНАЯ СИСТЕМА</h2></div>
           <div class="pink-system-intro"><h3 class="pink-heading">Розовый. Тропики. Кофе.</h3><p class="pink-copy">Фламинго, растительные формы и пастельные оттенки переходят со стен на печатные материалы.</p></div>
           <div class="pink-palette">
             <figure><div style="background:#F4D9D2"></div><figcaption>РОЗОВЫЙ <span>#F4D9D2</span></figcaption></figure>
@@ -87,8 +85,8 @@ const printPairs = [
           <p class="pink-note">Цветовые ориентиры по исходному макету меню</p>
         </section>
 
-        {printPairs.map(item => <section class="pink-section" aria-labelledby={`${item.id}-title`}>
-          <div class="pink-section-label"><span>{item.number}</span><h2 id={`${item.id}-title`}>{item.label}</h2></div>
+        {printPairs.map(item => <section class="chapter pink-section" aria-labelledby={`${item.id}-title`}>
+          <div class="chapter-label pink-section-label"><span>{item.number}</span><h2 id={`${item.id}-title`}>{item.label}</h2></div>
           <h3 class="pink-heading">{item.title}</h3>
           <p class="pink-intro">{item.description}</p>
           <div class="pink-pair pink-print-pair">
@@ -97,8 +95,8 @@ const printPairs = [
           </div>
         </section>)}
 
-        <section class="pink-section" id="business-cards" aria-labelledby="cards-title">
-          <div class="pink-section-label"><span>07</span><h2 id="cards-title">ВИЗИТКА</h2></div>
+        <section class="chapter pink-section" id="business-cards" aria-labelledby="cards-title">
+          <div class="chapter-label pink-section-label"><span>07</span><h2 id="cards-title">ВИЗИТКА</h2></div>
           <h3 class="pink-heading">Две стороны одной истории</h3>
           <p class="pink-intro">Контакты и социальные сети на одной стороне, «4-й кофе в подарок» — на другой.</p>
           <PinkFigure name="cards-mockup-revised" width={1448} height={1086} alt="Ровные стопки двух сторон визитки «Вкус кофе»: растительная графика с контактами и розовая карта лояльности с белым фламинго" caption="Мокап, созданный с помощью ИИ" />
@@ -108,8 +106,8 @@ const printPairs = [
           </div>
         </section>
 
-        <section class="pink-section" aria-labelledby="flyer-title">
-          <div class="pink-section-label"><span>08</span><h2 id="flyer-title">ФЛАЕР</h2></div>
+        <section class="chapter pink-section" aria-labelledby="flyer-title">
+          <div class="chapter-label pink-section-label"><span>08</span><h2 id="flyer-title">ФЛАЕР</h2></div>
           <h3 class="pink-heading">Яркая точка входа</h3>
           <p class="pink-intro">Напиток и скидка 10% на лицевой стороне. Ассортимент и адрес — на обороте.</p>
           <PinkFigure name="flyer-mockup" width={1448} height={1086} alt="Мокап двустороннего флаера «Вкус кофе» на светлой поверхности с розовыми акцентами" caption="Мокап, созданный с помощью ИИ" />
@@ -119,7 +117,7 @@ const printPairs = [
           </div>
         </section>
 
-        <section class="pink-section pink-ending" aria-labelledby="next-project">
+        <section class="case-finish pink-section pink-ending" aria-labelledby="next-project">
           <p class="pink-eyebrow" id="next-project">СЛЕДУЮЩИЙ ПРОЕКТ</p>
           <a class="pink-next" href="/projects/noir-coffee/">NOIR COFFEE <picture><source media="(max-width: 600px)" srcset="/assets/pink/next-arrow-mobile.svg" width="37" height="16" /><img src="/assets/pink/next-arrow.svg" width="79" height="29" alt="" /></picture></a>
           <div class="pink-end-actions"><a class="outline-button" href="/#projects">ВСЕ ПРОЕКТЫ <span aria-hidden="true">→</span></a><a class="pink-pdf-link" href={pdf} download>Скачать кейс в PDF <span aria-hidden="true">↓</span></a></div>

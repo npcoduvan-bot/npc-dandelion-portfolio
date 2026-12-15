@@ -1,0 +1,17 @@
+---
+import '../styles/case-system.css';
+
+interface Props {
+  live?: string;
+  pdf?: string;
+  size?: string;
+  illustrations?: boolean;
+}
+const { live, pdf, size, illustrations } = Astro.props;
+---
+<nav class="case-nav" aria-label="Навигация по кейсу">
+  <a href="/#projects"><span aria-hidden="true">←</span> Все проекты</a>
+  {live && <a href={live} target="_blank" rel="noopener noreferrer">Смотреть сайт <span aria-hidden="true">↗</span></a>}
+  {pdf && <a href={pdf} download>Скачать PDF <span class="case-file-size">{size}</span><span aria-hidden="true">↓</span></a>}
+  {illustrations && <a href="/#illustrations">Иллюстрации <span aria-hidden="true">↗</span></a>}
+</nav>

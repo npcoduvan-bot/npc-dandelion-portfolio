@@ -1,0 +1,53 @@
+<dialog class="screen-viewer" aria-label="Просмотр экрана">
+  <div class="viewer-actions">
+    <a target="_blank" rel="noopener">Оригинал ↗</a>
+    <button type="button" aria-pressed="false">Увеличить</button>
+    <form method="dialog"><button autofocus>Закрыть ×</button></form>
+  </div>
+  <div class="viewer-stage" tabindex="0"></div>
+</dialog>
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('.screen-viewer');
+  if (dialog?.showModal) {
+    const stage = dialog.querySelector<HTMLElement>('.viewer-stage')!;
+    const original = dialog.querySelector('a')!;
+    const zoom = dialog.querySelector<HTMLButtonElement>('[aria-pressed]')!;
+    const setZoom = (large: boolean) => {
+      stage.classList.toggle('is-large', large);
+      zoom.setAttribute('aria-pressed', String(large));
+      zoom.textContent = large ? 'Уместить' : 'Увеличить';
+      stage.scrollTo(0, 0);
+    };
+    document.querySelectorAll<HTMLAnchorElement>('[data-screen]').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return;
+        event.preventDefault();
+        const shot = link.querySelector('img')!;
+        const image = new Image();
+        image.src = original.href = link.href;
+        image.alt = shot.alt;
+        image.style.setProperty('--original-width', (shot.naturalWidth || shot.width) + 'px');
+        stage.replaceChildren(image);
+        dialog.showModal();
+        setZoom(false);
+      });
+    });
+    zoom.addEventListener('click', () => setZoom(!stage.classList.contains('is-large')));
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener('close', () => stage.replaceChildren());
+  }
+</script>
+<style>
+  :global(html:has(.screen-viewer[open])) { overflow: hidden; }
+  .screen-viewer { border: 0; padding: 0; color: #fff; background: transparent; max-width: 96vw; max-height: 96dvh; }
+  .screen-viewer::backdrop { background: rgb(9 8 7 / .96); }
+  .viewer-actions { display: flex; justify-content: flex-end; gap: clamp(12px, 3vw, 32px); align-items: center; padding: 0 5px 8px; }
+  .viewer-actions :is(a, button) { color: inherit; background: none; border: 0; font: 400 var(--caption)/1.5 var(--sans); cursor: pointer; min-height: 44px; padding: 0; display: inline-flex; align-items: center; }
+  .viewer-actions a { margin-right: auto; }
+  .viewer-actions :is(a, button):hover { text-decoration: underline; text-underline-offset: 4px; }
+  .viewer-stage { width: min(94vw, 1500px); height: calc(92dvh - 56px); overflow: auto; display: flex; }
+  .viewer-stage :global(img) { margin: auto; max-width: 100%; max-height: 100%; flex: none; }
+  .viewer-stage.is-large :global(img) { max-width: none; max-height: none; width: clamp(var(--original-width), 150%, calc(1.6 * var(--original-width))); }
+</style>

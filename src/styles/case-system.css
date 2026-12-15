@@ -1,0 +1,166 @@
+/* Shared editorial scale. Keep artwork, demonstrations and project colours local. */
+.portfolio-case {
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: Montserrat, Arial, sans-serif;
+  --title: clamp(3.5rem, 7.35vw, 6.625rem);
+  --heading: clamp(2.5rem, 4.1vw, 3.75rem);
+  --lead: clamp(1.625rem, 2.45vw, 2.25rem);
+  --copy: 1rem;
+  --label: .9375rem;
+  --caption: .8125rem;
+  --meta: .75rem;
+  --gutter: clamp(24px, 5.078125vw, 73.125px);
+  --section-gap: clamp(60px, 6.25vw, 88px);
+  --block-gap: clamp(32px, 3.35vw, 48px);
+  --grid-gap: clamp(20px, 1.7vw, 24px);
+  --paragraph-gap: 18px;
+  --caption-gap: 12px;
+}
+.portfolio-case .site-shell {
+  width: min(calc(100% - 2 * var(--gutter)), 1293.75px);
+  max-width: none;
+}
+.portfolio-case main { font: 400 var(--copy)/1.7 var(--sans); }
+.portfolio-case :is(p, dd, figcaption) { text-wrap: pretty; }
+.portfolio-case :is(h1, h2, h3, h4) { font-kerning: normal; text-wrap: balance; }
+.case-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  margin-bottom: var(--block-gap);
+  border-top: 1px solid color-mix(in srgb, currentColor 24%, transparent);
+}
+.case-nav a,
+.portfolio-case :is(.case-finish, .case-contact, .art-next) a:not(:where(.pink-next)) {
+  font: 400 var(--meta)/1.5 var(--sans);
+  letter-spacing: .075em;
+  text-transform: uppercase;
+  min-height: 44px;
+}
+.case-nav a { display: inline-flex; align-items: center; gap: .75em; }
+.case-nav a:first-child, .case-file-size { opacity: .8; }
+.case-nav a:hover, .case-nav a:focus-visible { opacity: 1; text-decoration: underline; text-underline-offset: 5px; }
+.case-nav a > span[aria-hidden] { font-size: 1.25em; }
+.portfolio-case .site-footer { font-size: var(--meta); margin: 0; padding-block: 20px; }
+
+.portfolio-case .case-opening { padding-block: 0 var(--section-gap); }
+.portfolio-case .case-opening h1 {
+  margin: 0;
+  font: 400 var(--title)/1.02 var(--serif);
+  letter-spacing: -.035em;
+}
+.portfolio-case :is(.case-hero-heading, .pink-hero-heading, .maria-hero-copy) { padding-bottom: var(--block-gap); }
+.portfolio-case :is(.case-subtitle, .pink-subtitle, .art-hero-caption, .levis-tagline, .nko-hero-lede) {
+  font: 400 var(--lead)/1.16 var(--serif);
+  letter-spacing: -.01em;
+  margin-top: var(--grid-gap);
+}
+.portfolio-case :is(.art-kicker, .nko-kicker, .levis-category, .maria-hero-title .maria-kicker, .alex-kicker) {
+  margin: 0 0 var(--grid-gap);
+}
+
+/* The divider belongs to the following chapter, including on tinted spreads. */
+.portfolio-case :is(.chapter, .case-finish, .art-next) {
+  margin-block: 0;
+  padding-block: var(--grid-gap) var(--section-gap);
+}
+.chapter-label {
+  display: flex;
+  align-items: baseline;
+  gap: var(--grid-gap);
+  margin: 0 0 var(--block-gap);
+  font: 400 var(--label)/1.5 var(--sans);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.portfolio-case .chapter-label h2 { font: inherit; margin: 0; letter-spacing: inherit; }
+.chapter-label > span:first-child { font: 400 var(--meta)/1.5 var(--sans); font-variant-numeric: tabular-nums; }
+.portfolio-case :is(.chapter h3:not(:where(.case-small-heading)), .nko-section h2, .maria-display, .art-statement,
+  .art-section-intro > p, .art-ink-intro, .case-finish > h2, .pink-next) {
+  font: 400 var(--heading)/1.1 var(--serif);
+  letter-spacing: -.02em;
+  text-wrap: balance;
+  margin: 0;
+}
+.portfolio-case .chapter > :is(h3, .art-section-intro, .art-ink-intro, .nko-section-head, .pink-system-intro,
+  .dima-real-screens-intro, .dima-photo-heading, .maria-albums-heading) { margin: 0 0 var(--grid-gap); }
+.portfolio-case :is(.chapter h4, .case-contact h2, .pink-contact h2, .art-next strong) {
+  font: 400 var(--lead)/1.16 var(--serif);
+  letter-spacing: -.01em;
+  text-transform: none;
+}
+.portfolio-case .case-finish > h2, .portfolio-case .case-finish > .pink-next { margin-block: var(--block-gap); }
+.portfolio-case :is(.case-about-grid, .pink-about-grid, .levis-about-grid, .maria-intro-grid, .nko-intro-grid,
+  .dima-overview-grid, .art-copy-grid, .alex-intro-grid) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--grid-gap) 6%;
+  align-items: start;
+}
+.portfolio-case :is(.case-pair, .case-uniform-grid, .case-palette, .pink-interiors, .pink-pair, .pink-palette,
+  .levis-gallery, .nko-logo-grid, .nko-business-grid, .nko-card-grid, .nko-letterheads, .maria-album-grid, .art-details) {
+  gap: var(--block-gap) var(--grid-gap);
+}
+
+/* Body copy, supporting information and captions */
+.portfolio-case :where(.chapter, .case-opening, .case-finish) :where(p) { margin-block: 0; }
+.portfolio-case :is(.chapter, .case-finish) p + p { margin-top: var(--paragraph-gap); }
+.portfolio-case :is(.chapter, .case-opening, .case-finish) :is(h1, h2, h3, h4) + p { margin-top: var(--grid-gap); }
+.portfolio-case .chapter > p:not([class]) { max-width: 68ch; }
+.portfolio-case .chapter dl { margin: var(--grid-gap) 0 0; }
+.portfolio-case .chapter dd { font: 400 .875rem/1.6 var(--sans); margin: 0; }
+.portfolio-case .chapter dt { margin: 0; }
+.portfolio-case .chapter :is(.case-scope, .levis-scope, .pink-scope, .maria-facts, .dima-facts) dt { margin-bottom: 8px; }
+.portfolio-case :is(.chapter dt, .case-category, .pink-category, .levis-category, .nko-kicker, .art-kicker, .art-credit,
+  .case-credit, .pink-credit, .case-small-heading, .pink-eyebrow, .maria-kicker, .maria-hero-aside span, .alex-kicker,
+  .dima-hero-top, .dima-screen-index, .case-finish > p:first-child, .art-next a span) {
+  font: 400 var(--meta)/1.6 var(--sans);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.portfolio-case :is(figcaption, .case-note, .case-rule, .pink-note, .nko-note, .dima-figure-note, .dima-screens-note,
+  .dima-gallery-nav, .maria-photo-credit, .maria-small-note, .maria-capture-note, .maria-palette li,
+  .art-section-intro > span, .comparison-controls p, .comparison-controls label, .live-project p) {
+  font: 400 var(--caption)/1.6 var(--sans);
+  letter-spacing: .015em;
+}
+.portfolio-case main figcaption { margin-top: var(--caption-gap); }
+.portfolio-case :is(.chapter > p, .case-opening > p):is(.pink-note, .nko-note, .case-note, .case-rule,
+  .maria-photo-credit, .dima-figure-note) { margin-top: var(--grid-gap); }
+.portfolio-case .chapter :is(.pink-intro, .case-section-intro) { margin-bottom: var(--grid-gap); }
+.portfolio-case :is(.case-finish .maria-result, .case-finish .dima-result, .nko-closing p:last-of-type) { margin-bottom: var(--block-gap); }
+.portfolio-case :is(.nko-palette small, .maria-palette span, .comparison-endpoints, .comparison-labels span) { font-size: var(--meta); }
+.portfolio-case .live-project { font-size: var(--copy); }
+.portfolio-case .live-project-controls { font-size: var(--caption); }
+
+@media (max-width: 1050px) {
+  .portfolio-case { --gutter: 24px; }
+}
+@media (max-width: 760px) {
+  .portfolio-case {
+    --title: clamp(2.875rem, 15vw, 5rem);
+    --heading: clamp(2.125rem, 10vw, 3.125rem);
+    --lead: clamp(1.5rem, 6.5vw, 1.875rem);
+    --section-gap: 48px;
+    --block-gap: 28px;
+    --grid-gap: 20px;
+    --paragraph-gap: 16px;
+    --caption-gap: 10px;
+    --copy: .9375rem;
+    --label: .8125rem;
+    --caption: .75rem;
+    --meta: .6875rem;
+    --gutter: clamp(18px, 6.15vw, 24px);
+  }
+  .case-nav { padding-top: 6px; margin-bottom: 22px; }
+  .case-nav a { letter-spacing: .04em; gap: .45em; }
+  .case-file-size { display: none; }
+  .portfolio-case :is(.case-about-grid, .pink-about-grid, .levis-about-grid, .maria-intro-grid, .nko-intro-grid,
+    .dima-overview-grid, .art-copy-grid, .alex-intro-grid) { grid-template-columns: 1fr; }
+  .portfolio-case :is(.case-palette, .pink-palette, .maria-album-grid, .nko-logo-grid, .nko-business-grid,
+    .nko-card-grid, .nko-letterheads, .art-details) { column-gap: 12px; }
+  .portfolio-case :is(.maria-facts, .dima-facts) { grid-template-columns: 1fr; gap: var(--grid-gap); }
+  .portfolio-case .art-next { flex-wrap: wrap; }
+}
